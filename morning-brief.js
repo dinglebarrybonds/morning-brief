@@ -1,7 +1,7 @@
 window.MORNING_BRIEF = {
  "date": "2026-12-01",
  "label": "Tue Dec 1, 2026",
- "asof": "As of 5:30 AM ET. 8:30 data not yet released. Next update: 8:35 AM ET.",
+ "asof": "As of 8:35 AM ET. No 8:30 AM US data scheduled today; premarket figures refreshed.",
  "outlook": {
   "rating": "neutral-bear",
   "text": "Tech rebounded sharply Monday, but oil near $90 Brent, a 10-year yield near 4.95%, and a fully priced Fed hike on Dec 9 keep a cautious tone. Hot ISM prices-paid or Friday payrolls (due Dec 4) could push yields and hike odds higher; calmer Hormuz headlines would help."
@@ -11,7 +11,7 @@ window.MORNING_BRIEF = {
    "tag": "DATA",
    "rating": "neutral",
    "why": "No 8:30 releases; ISM and JOLTS at 10:00",
-   "text": "No 8:30 AM ET US releases are scheduled today. Key data starts at 9:45 AM with S&P Global manufacturing PMI final (prior 54.5), then 10:00 AM ISM manufacturing (consensus about 55.0 vs 55.5 prior; prices paid about 71.0 vs 75.2) and JOLTS October openings (about 7.43M vs 7.52M prior), plus construction spending. Eurozone flash November CPI is expected at 3.8% y/y vs 4.0%, and Econoday lists a 10:00 AM Bowman speech; ADP is Wed 8:15 AM and payrolls Fri 8:30 AM (consensus about 87,500, unemployment 4.1%)."
+   "text": "No 8:30 AM ET US economic releases were scheduled today, so there is no new actual-versus-consensus print this morning. Key data starts at 9:45 AM with S&P Global manufacturing PMI final (prior 54.5), then 10:00 AM ISM manufacturing (consensus about 55.0 vs 55.5 prior; prices paid about 71.0 vs 75.2) and JOLTS October openings (about 7.43M vs 7.52M prior), plus construction spending. Eurozone flash November CPI is expected at 3.8% y/y vs 4.0%, and Econoday lists a 10:00 AM Bowman speech; ADP is Wed 8:15 AM and payrolls Fri 8:30 AM (consensus about 87,500, unemployment 4.1%)."
   },
   {
    "tag": "FED",
@@ -23,7 +23,7 @@ window.MORNING_BRIEF = {
    "tag": "OIL",
    "rating": "bearish-mild",
    "why": "Crude rebounding on Hormuz attacks",
-   "text": "Brent was about $90.7-92.5 and WTI about $82.5-84.4 early Tuesday (up about 0.2-2.5%, sources differ by timestamp) after both fell roughly 20% in November, their steepest monthly drop since March 2020. OPEC+ ended its weekend meeting without 2027 quotas (decision deferred to June 2027), Houthis claimed strikes on Saudi energy sites, and Saudi is expected to cut its January Asia OSP again."
+   "text": "Brent was about $90.7-92.5 and WTI about $82.5-84.4 early Tuesday (up about 0.2-2.5%, sources differ by timestamp) after both fell roughly 20% in November, their steepest monthly drop since March 2020. OPEC+ ended its weekend meeting without 2027 quotas (decision deferred to June 2027), Houthis claimed strikes on Saudi energy sites, and Saudi is expected to cut its January Asia OSP again. Around 7 AM ET, WTI was about $83.20 and Brent about $91.42, each up about 1%."
   },
   {
    "tag": "RATES",
@@ -35,7 +35,7 @@ window.MORNING_BRIEF = {
    "tag": "AI TRADE",
    "rating": "bullish-mild",
    "why": "Chip rebound, but breadth narrow and policy risk",
-   "text": "The Nasdaq Composite rose 1.45% to 24,479 and the S&P 500 0.65% on a chip and AI rebound, but most S&P members fell. Alphabet jumped about 7.3% on a report Google wanted more computing capacity from SpaceX; Palo Alto rose about 10%. Nvidia CEO Jensen Huang faces a closed-door House briefing today (Senate Banking appearance reported Thursday) on chip export and China-link questions; South Korea November exports more than doubled y/y to a record."
+   "text": "The Nasdaq Composite rose 1.45% to 24,479 and the S&P 500 0.65% on a chip and AI rebound, but most S&P members fell. Alphabet jumped about 7.3% on a report Google wanted more computing capacity from SpaceX; Palo Alto rose about 10%. Nvidia CEO Jensen Huang faces a closed-door House briefing today (Senate Banking appearance reported Thursday) on chip export and China-link questions; South Korea November exports more than doubled y/y to a record. Premarket around 7 AM ET, S&P 500 futures were up about 0.7% and Nasdaq-100 futures about 0.9%, with Broadcom up about 2.2% and AMD about 1.3% (one source)."
   },
   {
    "tag": "GLOBAL",
