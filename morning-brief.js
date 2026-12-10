@@ -1,17 +1,17 @@
 window.MORNING_BRIEF = {
  "date": "2026-12-10",
  "label": "Thu Dec 10, 2026",
- "asof": "As of 5:30 AM ET. 8:30 data not yet released. Next update: 8:35 AM ET.",
+ "asof": "As of 8:35 AM ET. 8:30 data released (CPI out; jobless claims figure not confirmed).",
  "outlook": {
   "rating": "neutral-bear",
-  "text": "Futures point lower (Nasdaq-100 about -1.1% to -1.3%) after the Fed's unanimous 25 bp hike to 4.00%-4.25% with two more hikes signaled for 2027, and ahead of the 8:30 AM ET November CPI. A cool core CPI (0.2% m/m or lower) would ease pressure, while a 0.3% or hotter core, more Hormuz disruption, or further Nvidia fallout would add to it."
+  "text": "November CPI printed in line on headline (-0.1% m/m, 3.7% y/y) with core 0.2% m/m, softer than the 0.3% some forecasters expected, but core y/y at 2.9% is up from 2.6%, and Nasdaq-100 premarket proxies are still about 0.8% lower after the Fed hike and AI funding worries. Hawkish Fed path, Hormuz risk and AI-sector stress keep the tone cautious; a softer claims print or oil decline would help."
  },
  "items": [
   {
    "tag": "DATA",
-   "rating": "neutral-bear",
-   "why": "Hot core would add to hike worries",
-   "text": "At 8:30 AM ET: November CPI is expected at -0.1% m/m (prior 0.4%) and 3.7% y/y (prior 3.7%), core CPI at 0.2% m/m (prior 0.3%) and 2.9% y/y (prior 2.6%), and initial jobless claims at about 192K-193K (prior 181K) with continuing claims near 1.71M-1.72M (prior 1.73M). Core m/m is the focus; commentary says 0.3% or higher would be unwelcome for rate-cut hopes. Last Friday's November payrolls unexpectedly declined, adding to the mixed backdrop; none of the 8:30 data is out yet."
+   "rating": "neutral-bull",
+   "why": "Core CPI 0.2% m/m eases hike worries",
+   "text": "November CPI at 8:30 AM ET: headline -0.1% m/m (as expected; prior +0.4%) and 3.7% y/y (unchanged from September), core +0.2% m/m (prior 0.3%; some previews had 0.3%) and 2.9% y/y (September 2.6%; no October y/y was published). Gasoline fell 8.6% and energy 4.6%, while shelter rose 0.4% and food 0.5%. SPY reportedly pared its premarket loss after the release, though QQQ was still about 0.8% lower at 7:44 AM. Initial claims (forecasts 190K-195K, prior 181K) were due at the same time and I could not confirm the actual figure."
   },
   {
    "tag": "FED",
@@ -29,19 +29,19 @@ window.MORNING_BRIEF = {
    "tag": "OIL",
    "rating": "neutral",
    "why": "Oil steady near $82 WTI, $89 Brent",
-   "text": "Brent was near $89.7 and WTI near $82.0 late Wednesday, with the Brent-WTI spread about $7-8. EIA showed commercial crude up 2.4M bbl to 424.6M (expected +1.3M), gasoline up 4.4M and distillates up 5.9M. Gains from Hormuz tanker attacks and a Houthi strike on a Saudi facility were offset by the inventory builds."
+   "text": "Brent held near $90 for a fourth straight session and WTI was near $82. EIA showed commercial crude up 2.4M bbl to 424.6M (expected +1.3M), gasoline up 4.4M and distillates up 5.9M, the biggest weekly distillate build since January 2025. Hormuz tanker attacks and a Houthi strike on a Saudi facility were offset by the inventory builds; the November CPI energy decline (-4.6%) reflected lower crude after Trump said the Iran war could end soon."
   },
   {
    "tag": "RATES",
    "rating": "neutral-bear",
    "why": "10-year near 4.94% keeps pressure on valuations",
-   "text": "The 10-year Treasury yield was about 4.94% this morning, and yields fell broadly after the Fed hike according to CNBC. The dollar is up about 0.1%; EUR/USD about 1.0866 and USD/JPY about 161.1. Gold was about $3,762 on Dec 7 (latest print found), down roughly 16% year to date and about 35% below its January peak above $5,500, and I found no confirmed spot print for this morning."
+   "text": "The 10-year Treasury yield was about 4.94% early Thursday (down about 4 bp after the Fed) and the 2-year near 4.79%, with the 2s10s slope at 16 bp, the flattest since late 2024. USD/JPY was about 160.9 and EUR/USD about 1.088. Gold traded about 1.5% lower near $3,775 after swinging between $3,720 and $3,850 around the Fed; I did not find a post-CPI yield print."
   },
   {
    "tag": "MOVERS",
    "rating": "neutral",
    "why": "Mixed single-name moves; Tesla still weak",
-   "text": "Tesla fell about 10% Monday (Dec 7) after SpaceX merger talks ended and was down another 4.3% Wednesday per Deutsche Bank, while Microsoft fell about 4% Wednesday (cause not confirmed). Mag-7 names fell about 1.6% Wednesday as a group. Among smaller names Wednesday, Chewy rose 28%, AeroVironment 34% and MBX 64%, while Ormat fell 9.7% after a roughly $600M stock sale. Asia closed mostly higher (Nikkei +0.77%, Kospi +1.71%) while the Stoxx 600 is down about 0.5%."
+   "text": "Tesla fell about 10% Monday (Dec 7) after SpaceX merger talks ended and was down another 4.3% Wednesday per Deutsche Bank, while Microsoft fell about 4% Wednesday (cause not confirmed). Mag-7 names fell about 1.6% Wednesday as a group. Among smaller names Wednesday, Chewy rose 28%, AeroVironment 34% and MBX 64%, while Ormat fell 9.7% after a roughly $600M stock sale. Asia closed mostly higher (Nikkei +0.77%, Kospi +1.71%) while the Stoxx 600 is down about 0.5%. Premarket: Adobe -5.6%, Ciena -5.2%, Broadcom +1.7%; Nasdaq-100 ETF QQQ about -0.8% at 7:44 AM and Samsung and SK Hynix up about 3% in Asia."
   },
   {
    "tag": "GEOPOLITICS",
@@ -75,8 +75,8 @@ window.MORNING_BRIEF = {
   {
    "tag": "EARNINGS",
    "rating": "neutral",
-   "why": "Few big names; Costco after close",
-   "text": "Ciena reports before the open (EPS estimate $1.76) and Costco reports after the close (EPS estimate $4.90). Toll Brothers fell about 6.5% premarket Tuesday on an EPS miss and AutoZone rose about 2% on a beat. I found no confirmed overnight results from large Nasdaq-100 names this morning."
+   "why": "Adobe and Ciena fall; Costco after close",
+   "text": "Adobe fell about 5.6% premarket to $196.42 after its annual report (disappointing guidance cited by Saxo; options implied about 8%), and Ciena (reported before the open) traded about 5.2% lower near $250.50 premarket versus an implied move of about 11%; I could not open Ciena's results. Broadcom, which reported Wednesday, was up about 1.7% premarket at $321.64. Costco reports after the close (EPS about $4.89-$5.02, revenue near $75B; options imply about 2.9%)."
   }
  ],
  "news": [
@@ -115,19 +115,19 @@ window.MORNING_BRIEF = {
    ]
   },
   {
-   "head": "US CPI due at 8:30 AM; core seen 0.2% m/m",
+   "head": "Nov CPI: headline -0.1% m/m, core 0.2%, 3.7% y/y",
    "day": "Thu Dec 10",
-   "rating": "neutral",
-   "why": "Outcome unknown; core is the swing factor",
-   "text": "November CPI is forecast at -0.1% m/m and 3.7% y/y, core at 0.2% m/m and 2.9% y/y; claims seen near 192K. A core reading of 0.3% or more would be unwelcome after the hike.",
+   "rating": "neutral-bull",
+   "why": "Core softer than feared; y/y core rose to 2.9%",
+   "text": "November CPI fell 0.1% m/m as expected and held at 3.7% y/y, while core rose 0.2% m/m and 2.9% y/y (from 2.6% in September). Gasoline dropped 8.6% on the month; shelter rose 0.4%.",
    "src": [
     [
-     "Investing Live events",
-     "https://investinglive.com/news/what-are-the-main-events-for-today-104/"
+     "StockAnalysis: US inflation holds at 3.7% in November",
+     "https://stockanalysis.com/news/cpi-inflation-november-2026/"
     ],
     [
-     "Raspberry Trades",
-     "https://raspberrytrades.com/stock-market-today"
+     "BLS CPI release",
+     "https://www.bls.gov/news.release/cpi.nr0.htm"
     ]
    ]
   },
@@ -248,7 +248,7 @@ window.MORNING_BRIEF = {
     "name": "Broadcom",
     "date": "Wed Dec 9 · after close",
     "head": "Q4 FY26 revenue $35.4B (up 97%) vs about $34.9B expected; adjusted EPS $3.91 vs about $3.83.",
-    "move": "After hours Dec 9: about +4% to roughly $329.85 after a $316.37 close (+1.4%); sources vary between +2.8% and +4.3%.",
+    "move": "Premarket Dec 10: about +1.7% to $321.64",
     "pts": [
      "Beat on both lines: adjusted EPS $3.91 (up 100% y/y) and revenue $35.4B; operating income $23.6B, 66.4% margin, consolidated gross margin 73%.",
      "Semiconductor solutions $26.5B (up 140%), of which AI semiconductors $22.3B (up 245%); infrastructure software $8.9B (up 28%); non-AI semis about $4.3B.",
@@ -264,7 +264,7 @@ window.MORNING_BRIEF = {
     "name": "Adobe",
     "date": "Wed Dec 9 · after close",
     "head": "Q4 FY26 revenue $6.87B (up 11%) vs $6.83B expected; non-GAAP EPS $6.38 vs $6.33.",
-    "move": "After hours Dec 9: about -6% to roughly $195 after a regular-session decline of about 5.7%.",
+    "move": "Premarket Dec 10: about -5.6% to $196.42",
     "pts": [
      "Small beat on revenue and EPS (GAAP EPS $4.80), but ending ARR of $28.1B (up 9.5%) missed the company's 10.2% target.",
      "FY26 subscription revenue: Creativity $11.89B (up 9%; Q4 up 6%), Productivity $7.49B (up 15%), customer experience orchestration $6.39B (up 18%).",
@@ -677,9 +677,9 @@ window.MORNING_BRIEF = {
   }
  },
  "econ": {
-  "asof": "Dec 10, 2026",
+  "asof": "Dec 10, 2026 (8:30 AM data included)",
   "takeaways": [
-   "Inflation: October CPI rose 0.4% (core 0.3%), above forecasts, and no y/y rate was published because of the shutdown data gap; the last y/y readings (Sep) were 3.7% headline and 2.6% core, and Oct PCE ran 3.8% headline and 3.3% core.",
+   "Inflation: November CPI fell 0.1% m/m (in line) and held at 3.7% y/y, with core up 0.2% m/m (consensus 0.3% in some sources) and 2.9% y/y versus 2.6% in September; gasoline fell 8.6% while shelter rose 0.4%, and October PCE ran 3.8% headline and 3.3% core.",
    "Producer prices: October PPI final demand rose 0.3% m/m (0.4% expected) after an upwardly revised 1.4% in September, and is up 6.5% y/y, the largest rise since late 2022; November PPI is due Dec 15.",
    "Labor market: November payrolls fell 6,000 versus about 90,000 expected, yet unemployment dipped to 4.0%; initial claims of 181,000 (week of Nov 28) were the lowest since 1969, and wage growth slowed to 3.0% y/y.",
    "Consumer: October retail sales rose 0.2% (in line) with the control group up 0.6%; sentiment rebounded in November, with UMich at 51.5 and the Conference Board at 103.3, the highest since Jan 2025.",
@@ -688,31 +688,41 @@ window.MORNING_BRIEF = {
   "items": [
    {
     "name": "CPI m/m (headline)",
-    "period": "Oct",
-    "date": "Nov 10",
-    "actual": "0.4%",
-    "expected": "0.3%",
-    "prior": "0.6%",
+    "period": "Nov",
+    "date": "Dec 10",
+    "actual": "-0.1%",
+    "expected": "-0.1%",
+    "prior": "0.4%",
     "kind": "infl",
-    "res": "hot"
-   },
-   {
-    "name": "Core CPI m/m",
-    "period": "Oct",
-    "date": "Nov 10",
-    "actual": "0.3%",
-    "expected": "0.2%",
-    "prior": "0.3%",
-    "kind": "infl",
-    "res": "hot"
+    "res": "inline"
    },
    {
     "name": "CPI y/y (headline)",
-    "period": "Sep",
-    "date": "Oct 14",
+    "period": "Nov",
+    "date": "Dec 10",
     "actual": "3.7%",
-    "expected": "",
-    "prior": "",
+    "expected": "3.7%",
+    "prior": "3.7% (Sep)",
+    "kind": "infl",
+    "res": "inline"
+   },
+   {
+    "name": "Core CPI m/m",
+    "period": "Nov",
+    "date": "Dec 10",
+    "actual": "0.2%",
+    "expected": "0.3%",
+    "prior": "0.3%",
+    "kind": "infl",
+    "res": "cool"
+   },
+   {
+    "name": "Core CPI y/y",
+    "period": "Nov",
+    "date": "Dec 10",
+    "actual": "2.9%",
+    "expected": "2.9%",
+    "prior": "2.6% (Sep)",
     "kind": "infl",
     "res": "inline"
    },
@@ -870,7 +880,7 @@ window.MORNING_BRIEF = {
   "upcoming": [
    [
     "Thu Dec 10 · 8:30 AM ET",
-    "CPI (Nov) and initial jobless claims"
+    "Initial jobless claims (actual not confirmed at 8:35)"
    ],
    [
     "Thu Dec 10 · 1:00 PM ET",
@@ -894,6 +904,10 @@ window.MORNING_BRIEF = {
    ]
   ],
   "sources": [
+   [
+    "StockAnalysis: November 2026 CPI",
+    "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+   ],
    [
     "BLS / StockAnalysis: October 2026 CPI",
     "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
@@ -1591,6 +1605,14 @@ window.MORNING_BRIEF = {
   [
    "Longbridge premarket",
    "https://longbridge.com/en/topics/45633557"
+  ],
+  [
+   "Unusual Whales premarket brief Dec 10",
+   "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+  ],
+  [
+   "Saxo Market Quick Take Dec 10",
+   "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   ]
  ]
 };
