@@ -1,246 +1,246 @@
 window.MORNING_BRIEF = {
- "date": "2026-12-10",
- "label": "Thu Dec 10, 2026",
- "asof": "As of 8:35 AM ET. 8:30 data released (CPI out; jobless claims figure not confirmed).",
+ "date": "2026-12-11",
+ "label": "Fri Dec 11, 2026",
+ "asof": "As of 5:30 AM ET. 8:30 data not yet released. Next update: 8:35 AM ET.",
  "outlook": {
-  "rating": "neutral-bear",
-  "text": "November CPI printed in line on headline (-0.1% m/m, 3.7% y/y) with core 0.2% m/m, softer than the 0.3% some forecasters expected, but core y/y at 2.9% is up from 2.6%, and Nasdaq-100 premarket proxies are still about 0.8% lower after the Fed hike and AI funding worries. Hawkish Fed path, Hormuz risk and AI-sector stress keep the tone cautious; a softer claims print or oil decline would help."
+  "rating": "bear",
+  "text": "Thursday's 2.9% S&P 500 drop (about 10% below its Oct 6 record) was driven by AI-funding worries, a hawkish Fed and sticky 3.7% inflation, and Nasdaq-100 futures are about 1% lower this morning after Asia sold off hard. Lower oil and a 10-year yield near 4.87% help at the margin; stabilization in AI-linked credit and a calm shutdown vote would change the tone."
  },
  "items": [
   {
-   "tag": "DATA",
-   "rating": "neutral-bull",
-   "why": "Core CPI 0.2% m/m eases hike worries",
-   "text": "November CPI at 8:30 AM ET: headline -0.1% m/m (as expected; prior +0.4%) and 3.7% y/y (unchanged from September), core +0.2% m/m (prior 0.3%; some previews had 0.3%) and 2.9% y/y (September 2.6%; no October y/y was published). Gasoline fell 8.6% and energy 4.6%, while shelter rose 0.4% and food 0.5%. SPY reportedly pared its premarket loss after the release, though QQQ was still about 0.8% lower at 7:44 AM. Initial claims (forecasts 190K-195K, prior 181K) were due at the same time and I could not confirm the actual figure."
+   "tag": "AI TRADE",
+   "rating": "bear",
+   "why": "AI financing stress hits Nvidia, chips, suppliers",
+   "text": "Nscale, an Nvidia-backed neocloud, paused its West Virginia campus built for Anthropic (a roughly $45B compute commitment) until financing closes, which it expects in Q1 2027. Nvidia fell more than 5% Thursday after its delayed 10-Q disclosed SEC, DOJ and Commerce probes tied to Megaspeed; AMD and Intel fell about 7%, CoreWeave 6%, Nebius nearly 10% and Caterpillar 6% to 8%, and the semiconductor ETF SMH lost about 5%. Overnight Kospi fell as much as 5.4%, Nikkei about 3.8%, and Nasdaq-100 futures are down roughly 1.1% to 1.2%."
   },
   {
    "tag": "FED",
-   "rating": "neutral-bear",
-   "why": "Hike plus two more signaled for 2027",
-   "text": "The Fed raised rates 25 bp on Dec 9 to 4.00%-4.25%, unanimously, and projections imply roughly 4.6% by end-2027 (two more hikes). Chair Warsh said activity is expanding at a strong pace and inflation remains elevated but is not worsening; President Trump criticized the hike. Stocks swung (S&P 500 and Nasdaq each down more than 1% intraday) before closing about flat, and futures now imply a 65% chance of another hike in January per CME FedWatch (as of Dec 7)."
-  },
-  {
-   "tag": "AI TRADE",
-   "rating": "bearish-mild",
-   "why": "Nvidia governance and export probes weigh on AI leader",
-   "text": "Nvidia filed its delayed 10-Q after disclosing material internal-control weaknesses tied to a board probe of CEO Jensen Huang's ties to a Megaspeed executive; the filing also flags possible fines related to controlled-chip shipments in Taiwan, and SEC and DOJ inquiries. The stock rose about 2% on the filing in some trading but was weaker in others, and it is roughly 16% lower over the prior four sessions through Dec 7. The Philadelphia semiconductor index jumped about 3.3% Wednesday after falling more than 10% in three sessions, while AMD and Micron slipped about 3% after hours."
-  },
-  {
-   "tag": "OIL",
-   "rating": "neutral",
-   "why": "Oil steady near $82 WTI, $89 Brent",
-   "text": "Brent held near $90 for a fourth straight session and WTI was near $82. EIA showed commercial crude up 2.4M bbl to 424.6M (expected +1.3M), gasoline up 4.4M and distillates up 5.9M, the biggest weekly distillate build since January 2025. Hormuz tanker attacks and a Houthi strike on a Saudi facility were offset by the inventory builds; the November CPI energy decline (-4.6%) reflected lower crude after Trump said the Iran war could end soon."
+   "rating": "bear",
+   "why": "Hike, more hikes projected, Warsh stays hawkish",
+   "text": "The Fed raised rates 25 bp unanimously on Dec 9 to 4.00%-4.25%, and projections point to two more hikes in 2027, with a possible third. Chair Warsh said the economy is expanding at a strong pace, did not submit his own dot, and said White House pressure does not trouble him; President Trump called the policy \"INSANE!\" on Truth Social. Bank stocks fell about 3% Thursday and major bank indexes are in bear-market territory. Fed speakers today include Barkin and Goolsbee around 9:40 AM ET, Waller around 2:00 PM and Cook around 2:15 PM (times vary by source)."
   },
   {
    "tag": "RATES",
+   "rating": "neutral-bull",
+   "why": "Yields easing but dollar surge tightens conditions",
+   "text": "The 10-year Treasury closed Thursday at 4.93% (intraday high near 4.99%) and was around 4.87% early Friday, with the 2-year near 4.71%; one source says a close above 5% would likely reignite selling in growth stocks. The dollar index closed near 105.7 after a gain of about 1%, its biggest one-day rise since 2025 by one account (sources differ on the level), and USD/JPY is near 161.7. Gold is near $3,650 to $3,660 an ounce after about a 2.5% drop Thursday. The Japanese 10-year yield fell about 8 bp to 2.56%, and Goldman expects a BOJ hike to 1.5% at next week's meeting."
+  },
+  {
+   "tag": "DATA",
+   "rating": "neutral",
+   "why": "No major US data; shutdown deadline looms",
+   "text": "No major US economic release is scheduled at 8:30 AM ET today. Thursday's November CPI was -0.1% m/m and 3.7% y/y as expected and initial claims were reported at 193K per one source. The federal funding deadline is tonight (11:59 PM ET): the House passed a stopgap through Mar 19 by 344-74 and the Senate takes it up today. Next week brings PPI on Tue Dec 15 and retail sales on Wed Dec 16 (dates per one source; check the calendar section)."
+  },
+  {
+   "tag": "EARNINGS",
    "rating": "neutral-bear",
-   "why": "10-year near 4.94% keeps pressure on valuations",
-   "text": "The 10-year Treasury yield was about 4.94% early Thursday (down about 4 bp after the Fed) and the 2-year near 4.79%, with the 2s10s slope at 16 bp, the flattest since late 2024. USD/JPY was about 160.9 and EUR/USD about 1.088. Gold traded about 1.5% lower near $3,775 after swinging between $3,720 and $3,850 around the Fed; I did not find a post-CPI yield print."
+   "why": "Adobe and Ciena disappoint; Costco beat helped by one-offs",
+   "text": "Adobe guided fiscal 2027 revenue to $27.9B-$28.1B versus $29.05B expected and recurring revenue growth to about 3% (from 9.5%); shares fell about 5.7% Wednesday and slid further Thursday. Ciena reported before the open Thursday with revenue of $1.80B (+33%) beating, adjusted EPS of $1.89 missing $2.08 on a $128M inventory charge, and fell about 13% in the session. Costco (after the close Thursday) reported revenue of $75.77B versus about $74.98B and EPS of $5.66 versus about $4.95, including about $0.73 of one-time benefits, and was little changed after hours. No major earnings are scheduled today; Oracle is expected to report Dec 14 per one source."
+  },
+  {
+   "tag": "OIL",
+   "rating": "neutral-bull",
+   "why": "Lower oil eases inflation pressure",
+   "text": "Brent fell about 4.5% to roughly $85.7-$85.9 and WTI about 5% to roughly $77.9 early Friday, with both heading for about 5% weekly declines, on ample-supply expectations, softer demand and a smaller geopolitical premium. WTI closed Thursday near $81.4. Sources differ slightly on exact levels, which were taken from overnight reports."
   },
   {
    "tag": "MOVERS",
-   "rating": "neutral",
-   "why": "Mixed single-name moves; Tesla still weak",
-   "text": "Tesla fell about 10% Monday (Dec 7) after SpaceX merger talks ended and was down another 4.3% Wednesday per Deutsche Bank, while Microsoft fell about 4% Wednesday (cause not confirmed). Mag-7 names fell about 1.6% Wednesday as a group. Among smaller names Wednesday, Chewy rose 28%, AeroVironment 34% and MBX 64%, while Ormat fell 9.7% after a roughly $600M stock sale. Asia closed mostly higher (Nikkei +0.77%, Kospi +1.71%) while the Stoxx 600 is down about 0.5%. Premarket: Adobe -5.6%, Ciena -5.2%, Broadcom +1.7%; Nasdaq-100 ETF QQQ about -0.8% at 7:44 AM and Samsung and SK Hynix up about 3% in Asia."
+   "rating": "bear",
+   "why": "Selloff was broad, led by tech and financials",
+   "text": "Thursday's selloff was broad: about 95% of S&P 500 members fell and every sector declined, led by technology (-4.2%) and materials (-3.9%), with the VIX at 26.2 after touching about 40 intraday. Goldman cut Target to sell (down about 2%); Ubisoft jumped 17-18% after Tencent pledged help refinancing its debt. After hours GameStop fell about 14% on a share-sale filing, Stitch Fix rose about 17% and RH fell about 9%. The Kospi fell about 5% (SK Hynix more than 7%, Samsung about 5%)."
   },
   {
    "tag": "GEOPOLITICS",
    "rating": "neutral",
-   "why": "Several flashpoints, none decisive this morning",
+   "why": "China truce extension offsets Iran war tension",
    "bullets": [
     [
      "Iran / Middle East",
-     "Iran's foreign minister said Tehran submitted a seven-point proposal and would reopen Hormuz within 48 hours if Washington meets its demands, while the IRGC says it will control the strait indefinitely. Qatar condemned an attack on its LNG carrier Umm Slal, and Houthi strikes hit a Saudi gas facility around Dec 8-9. Oil sits near $89 Brent."
+     "The House passed a fourth Iran war powers resolution 213-208 on Dec 10, which is largely symbolic as the Senate has not acted and the White House opposes it; Qatar blamed Iran for an attack on its LNG carrier Umm Slal. An Iranian official said the ball is in America's court on reopening shipping."
     ],
     [
      "Russia / Ukraine",
-     "US-brokered talks in Abu Dhabi on Nov 10 were the first since February; Putin still demands all of Donbas and Kyiv refuses to cede land. I found no newer confirmed development this week; the market angle is limited unless a ceasefire framework emerges."
+     "Putin said Dec 10 that Zelensky should come to Moscow for talks; Kushner said significant challenges remain and Rubio said the war is not near resolution. A Macron-Zelensky Paris meeting set for Dec 11 was postponed, and a Paris air-defense coalition meeting is set for Dec 16."
     ],
     [
      "China",
-     "Late November the US announced Section 301 tariffs on 14 partners including China (20% rate, with a 40% threat if talks fail) after the Supreme Court struck down earlier tariffs. Beijing extended its rare-earth suspension through Jan 10, 2027, and the trade truce expires in January; a Trump-Xi meeting is planned at the G20 in Miami this month. Nvidia's Megaspeed probe adds chip-control risk."
+     "Trump said the US and China will extend the trade truce that expires Jan 10 ahead of a meeting with Xi, with the US easing some chip-technology and ethane limits and Beijing extending its suspension of gallium, germanium and antimony export bans. Washington has also floated new 15% to 35% tariffs on China, the EU and other economies, and Nvidia chip-smuggling probes continue."
     ],
     [
-     "France / Europe",
-     "France's prime minister pushed part of the 2027 budget through without a vote, with the deficit seen above 5% of GDP and borrowing costs surging. This keeps European bond and equity risk elevated."
+     "Japan / Europe",
+     "Japan's November wholesale inflation rose to 7.7%, and French borrowing costs have climbed with a deficit seen above 5% of GDP."
     ]
    ]
   },
   {
    "tag": "HORMUZ",
-   "rating": "bearish-mild",
-   "why": "Strait still restricted; attacks continue",
-   "text": "Tracker counts differ widely: AIS-visible traffic was about 7 transits a day over the week to Dec 8 versus roughly 85 pre-war (about 9%), IMF PortWatch showed 1.7 a day in late November, while US-escorted transits ran about 33 a day on Dec 3-5. Six tankers were attacked Dec 4-7 off the UAE and in the strait, Iran says several hit mines, and CENTCOM destroyed a second Iranian mine-laying drone boat on Dec 4. The US blockade of Iranian ports continues (166 vessels redirected, 7 disabled since July), and JMIC rates the strait threat SEVERE with war-risk insurance elevated. Iran says it will reopen within 48 hours if its seven demands are met, and Brent holds near $89."
-  },
-  {
-   "tag": "EARNINGS",
-   "rating": "neutral",
-   "why": "Adobe and Ciena fall; Costco after close",
-   "text": "Adobe fell about 5.6% premarket to $196.42 after its annual report (disappointing guidance cited by Saxo; options implied about 8%), and Ciena (reported before the open) traded about 5.2% lower near $250.50 premarket versus an implied move of about 11%; I could not open Ciena's results. Broadcom, which reported Wednesday, was up about 1.7% premarket at $321.64. Costco reports after the close (EPS about $4.89-$5.02, revenue near $75B; options imply about 2.9%)."
+   "rating": "neutral-bear",
+   "why": "Strait effectively closed; oil ignoring it for now",
+   "text": "IMF PortWatch counted just 2 transits on Dec 6 versus a pre-war baseline of about 85 a day, while US-facilitated transits ran about 33 a day on Dec 3-5 and CENTCOM says about 4,500 vessels have been escorted in total, so counts differ by method. Iranian state media claimed Friday that a tanker hit a mine and that Iran downed a US drone, neither confirmed. The US blockade of Iranian ports continues and Washington urged shippers and traders on Dec 10 to raise transits without extra military support. Brent still fell about 4.5% to near $86 overnight."
   }
  ],
  "news": [
   {
-   "head": "Fed hikes 25 bp to 4.00%-4.25%, signals two more",
-   "day": "Wed Dec 9",
-   "rating": "bear",
-   "why": "Tighter policy path pressures valuations",
-   "text": "The Fed raised rates unanimously by 25 bp and projects about 4.6% by end-2027. Warsh said growth is strong and inflation elevated but not worsening; stocks recovered from over 1% intraday losses to close flat.",
-   "src": [
-    [
-     "CNBC live updates",
-     "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-    ],
-    [
-     "TMGM market news",
-     "https://tmgm.com/en/analysis/market-news/article/dow-jones-futures-dip-ahead-of-us-cpi-report-202612100855"
-    ]
-   ]
-  },
-  {
-   "head": "Nvidia files delayed 10-Q, flags control weaknesses",
-   "day": "Wed Dec 9",
-   "rating": "bear",
-   "why": "Governance and export probes hit AI leader",
-   "text": "Nvidia disclosed material weaknesses in internal controls tied to a board probe of CEO Jensen Huang's relationships, and a review of controlled-chip shipments in Taiwan with possible fines. The stock closed down 7.8% at $138.81 on Dec 4 and is about 42% below its October record.",
-   "src": [
-    [
-     "StockTitan on Nvidia late 10-Q",
-     "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
-    ],
-    [
-     "CNBC live updates",
-     "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-    ]
-   ]
-  },
-  {
-   "head": "Nov CPI: headline -0.1% m/m, core 0.2%, 3.7% y/y",
+   "head": "S&P 500 falls 2.9%, Nasdaq 3%, Dow 1,587 points",
    "day": "Thu Dec 10",
-   "rating": "neutral-bull",
-   "why": "Core softer than feared; y/y core rose to 2.9%",
-   "text": "November CPI fell 0.1% m/m as expected and held at 3.7% y/y, while core rose 0.2% m/m and 2.9% y/y (from 2.6% in September). Gasoline dropped 8.6% on the month; shelter rose 0.4%.",
+   "rating": "bear",
+   "why": "Broad selloff, S&P about 10% off record",
+   "text": "The S&P 500 closed at 7,046.57 (-2.91%), the Nasdaq Composite at 23,334.34 (-3.03%) and the Dow at 49,148.59 (-3.13%), its worst day since Nov 5. The VIX rose to 26.2 and the S&P is about 9.9% below its Oct 6 record.",
    "src": [
     [
-     "StockAnalysis: US inflation holds at 3.7% in November",
-     "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+     "CNBC: stock market Dec 10",
+     "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
     ],
     [
-     "BLS CPI release",
-     "https://www.bls.gov/news.release/cpi.nr0.htm"
+     "Portfolio Terminal close report",
+     "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
     ]
    ]
   },
   {
-   "head": "Semiconductors rebound 3% after heavy selloff",
-   "day": "Wed Dec 9",
-   "rating": "bullish-mild",
-   "why": "Chips bounce but trend remains weak",
-   "text": "The Philadelphia semiconductor index rose about 3.3% after falling more than 10% in three sessions. Futures point lower again this morning, with Nasdaq-100 down about 1.1% to 1.3%.",
-   "src": [
-    [
-     "TMGM market news",
-     "https://tmgm.com/en/analysis/market-news/article/dow-jones-futures-dip-ahead-of-us-cpi-report-202612100855"
-    ],
-    [
-     "Raspberry Trades",
-     "https://raspberrytrades.com/stock-market-today"
-    ]
-   ]
-  },
-  {
-   "head": "Hormuz tanker attacks and mines persist",
+   "head": "Nscale pauses Anthropic data center over financing",
    "day": "Wed Dec 9",
    "rating": "bear",
-   "why": "Supply risk and war-risk costs stay elevated",
-   "text": "Six tankers were attacked Dec 4-7; Iran says tankers hit mines and Qatar condemned an attack on an LNG carrier. Iran offered a seven-point proposal to reopen the strait in 48 hours if its demands are met.",
+   "why": "AI buildout funding risk spreads to suppliers",
+   "text": "Nscale began a managed ramp-down of its West Virginia campus tied to Anthropic's roughly $45B compute deal and expects financing in Q1 2027. Caterpillar fell 6% to 8%, CoreWeave 6% and Nebius nearly 10% on Thursday.",
    "src": [
     [
-     "gCaptain",
-     "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
+     "CNBC: stock market Dec 10",
+     "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
     ],
     [
-     "Stocktwits oil wrap",
-     "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-crude-holds-below-90-despite-iran-s-hormuz-threats-as-us-oil-inventories-climb/cN5Zn6gR9Di"
+     "PreMarket Daily: Nscale halt",
+     "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/"
     ]
    ]
   },
   {
-   "head": "Oil steady: Brent $89.7, WTI $82 as stocks build",
+   "head": "Fed hikes 25 bp to 4.00%-4.25%, signals more",
    "day": "Wed Dec 9",
-   "rating": "neutral",
-   "why": "Geopolitical premium offset by US builds",
-   "text": "EIA reported a 2.4M bbl crude build to 424.6M versus 1.3M expected, with gasoline up 4.4M and distillates up 5.9M. US output is about 14.2M bpd.",
+   "rating": "bear",
+   "why": "Further tightening projected for 2027",
+   "text": "The Fed voted unanimously to raise rates a quarter point, with projections showing two more hikes in 2027 and a possible third. Warsh called growth strong and Trump criticized the move; bank stocks fell about 3% Thursday.",
    "src": [
     [
-     "PolyesterTime oil prices",
-     "https://www.polyestertime.com/us-iran-war-oil-prices-89/"
+     "CNBC: Fed takeaways",
+     "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
     ],
     [
-     "Stocktwits oil wrap",
-     "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-crude-holds-below-90-despite-iran-s-hormuz-threats-as-us-oil-inventories-climb/cN5Zn6gR9Di"
+     "CNBC: stock market Dec 10",
+     "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
     ]
    ]
   },
   {
-   "head": "Tesla extends slide after SpaceX merger talks end",
-   "day": "Mon Dec 7",
-   "rating": "bearish-mild",
-   "why": "Mega-cap drag; deal premium erased",
-   "text": "Tesla and SpaceX ended merger talks over valuation; Tesla fell about 10% Monday and about 4.3% more Wednesday, per Deutsche Bank. Market value lost was estimated near $168B on Monday.",
+   "head": "Nvidia falls 5% on 10-Q probe disclosures",
+   "day": "Thu Dec 10",
+   "rating": "bear",
+   "why": "Index heavyweight near 2026 low",
+   "text": "Nvidia closed down more than 5% (about -5.5% by one source) near a 2026 low after its delayed 10-Q disclosed SEC, DOJ and state inquiries and probes tied to Megaspeed. It was the largest drag on the S&P 500 (about 20 points).",
    "src": [
     [
-     "Electrek",
-     "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+     "CNBC: stock market Dec 10",
+     "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
     ],
     [
-     "Longbridge premarket",
-     "https://longbridge.com/en/topics/45633557"
+     "Portfolio Terminal close report",
+     "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
     ]
    ]
   },
   {
-   "head": "Chewy, AeroVironment surge on earnings",
+   "head": "Asia rout: Kospi -5%, Nikkei -3.8% on AI fears",
+   "day": "Fri Dec 11",
+   "rating": "bear",
+   "why": "Chip-heavy Asian indexes signal weak open",
+   "text": "The Kospi fell as much as 5.4% (a sidecar halted program selling) with SK Hynix down more than 7%, and the Nikkei fell about 3.1% to 3.8% intraday. The Hang Seng and Shanghai fell about 1%; Nasdaq-100 futures are down about 1.2%.",
+   "src": [
+    [
+     "InvestingLive Asia-Pacific news",
+     "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    ],
+    [
+     "GazeWire: futures",
+     "https://gazewire.com/economy/capital-markets/us-futures-slide-on-ai-financing-worries-yields-drop-oil-tumbles"
+    ]
+   ]
+  },
+  {
+   "head": "Oil drops about 5%: Brent near $86, WTI near $78",
+   "day": "Fri Dec 11",
+   "rating": "neutral-bull",
+   "why": "Cheaper crude eases inflation worries",
+   "text": "Brent fell about 4.7% to $85.93 and WTI about 5% to $77.85 early Friday, both on pace for roughly 5% weekly declines. Hormuz remains effectively closed by transit counts (2 transits Dec 6 versus an 85-a-day baseline).",
+   "src": [
+    [
+     "GazeWire: futures and oil",
+     "https://gazewire.com/economy/capital-markets/us-futures-slide-on-ai-financing-worries-yields-drop-oil-tumbles"
+    ],
+    [
+     "Straits Daily Brief Dec 11",
+     "https://straits.live/briefs/2026-12-11"
+    ]
+   ]
+  },
+  {
+   "head": "Adobe guides FY27 revenue $1B below consensus",
    "day": "Wed Dec 9",
+   "rating": "bear",
+   "why": "Software AI-disruption worry; ARR growth to 3%",
+   "text": "Adobe guided fiscal 2027 revenue to $27.9B-$28.1B versus $29.05B expected and ARR growth to about 3% from 9.5%, though adjusted EPS guidance of $28.00-$28.20 beat. Shares fell about 5.7% in the session and about another 5.6% after hours.",
+   "src": [
+    [
+     "StockAnalysis: Adobe outlook",
+     "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook"
+    ]
+   ]
+  },
+  {
+   "head": "Ciena misses EPS on inventory charge, stock falls",
+   "day": "Thu Dec 10",
+   "rating": "bear",
+   "why": "Optical beat on revenue but EPS miss hits AI names",
+   "text": "Ciena posted fiscal Q4 revenue of $1.80B (+33%) versus $1.76B expected but adjusted EPS of $1.89 versus $2.08 on a $128M inventory charge. It guided fiscal 2027 revenue to $8.4B-$8.8B and announced a $5B buyback; shares fell about 13% by mid-afternoon.",
+   "src": [
+    [
+     "Investing.com: Ciena Q4",
+     "https://www.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5079053"
+    ]
+   ]
+  },
+  {
+   "head": "Costco beats, but one-offs drive about half of EPS gain",
+   "day": "Thu Dec 10",
    "rating": "neutral",
-   "why": "Strength in small and mid caps, little index impact",
-   "text": "Chewy rose 28.3% after a beat-and-raise quarter and AeroVironment 33.8% after an earnings beat and raised outlook, per Raspberry Trades. Ormat fell 9.7% after a roughly $600M stock sale.",
+   "why": "Strong sales, flat reaction, one-time boost",
+   "text": "Costco reported fiscal Q1 revenue of $75.77B versus about $74.98B expected and EPS of $5.66 versus roughly $4.95, with about $0.73 per share from one-time tax and tariff-refund items. Shares were little changed after hours near $1,068-$1,076.",
    "src": [
     [
-     "Raspberry Trades",
-     "https://raspberrytrades.com/stock-market-today"
+     "Investing.com: Costco Q1 slides",
+     "https://in.investing.com/news/stock-market-news/costco-q1-fy2027-slides-sales-surge-127-eps-beats-on-tax-gains-93CH-5752461"
     ]
    ]
   },
   {
-   "head": "Nonfarm payrolls unexpectedly fell in November",
-   "day": "Fri Dec 4",
-   "rating": "neutral-bear",
-   "why": "Weak jobs complicate Fed hike path",
-   "text": "The economy unexpectedly lost jobs in November, per Reuters via Khaleej Times, as traders still fully priced the Dec 9 hike. Gold rose 3.7% that week before easing.",
+   "head": "US-China truce to be extended; shutdown deadline tonight",
+   "day": "Thu Dec 10",
+   "rating": "neutral",
+   "why": "Trade relief offset by funding-deadline uncertainty",
+   "text": "Trump said the US-China trade truce due to expire Jan 10 will be extended before an expected Xi meeting, with eased chip-technology limits and suspended Chinese mineral export bans. Separately, the government funding deadline is 11:59 PM ET tonight with a House-passed stopgap to Mar 19 awaiting a Senate vote.",
    "src": [
     [
-     "Khaleej Times gold report",
-     "https://www.khaleejtimes.com/business/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus"
-    ]
-   ]
-  },
-  {
-   "head": "New US Section 301 tariffs hit China, EU, India",
-   "day": "Fri Nov 27",
-   "rating": "neutral-bear",
-   "why": "Trade-policy uncertainty ahead of January truce expiry",
-   "text": "The administration announced tariffs on 14 partners, with China at 20% and a 40% threat if talks fail, after the Supreme Court struck down earlier tariffs. Trump and Xi are due to meet at the G20 in Miami this month.",
-   "src": [
+     "Washington Times: truce extension",
+     "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/"
+    ],
     [
-     "Al Jazeera",
-     "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan"
+     "NPR: Senate funding vote",
+     "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
     ]
    ]
   }
  ],
  "earnings": {
-  "asof": "Dec 10, 2026",
+  "asof": "Dec 11, 2026",
   "items": [
    {
     "idx": "ndx",
@@ -272,6 +272,38 @@ window.MORNING_BRIEF = {
      "FY27 guidance: revenue $27.9B to $28.1B (below the roughly $29B Street view), non-GAAP EPS $28.00 to $28.20, ending ARR growth of about 3%, Creativity roughly flat; Q1 revenue $7.30B to $7.35B.",
      "Capex not disclosed in the sources reviewed; bought back 34.2M shares for $8.84B in FY26 (share count down about 7%).",
      "Q4 operating cash flow $2.80B and FY26 $10.45B (FY27 guided about $11B); RPO $23.36B (up 4%); cash and short-term investments $5.95B; FY27 has a 53rd week worth about $520M of revenue."
+    ]
+   },
+   {
+    "idx": "ndx",
+    "sym": "COST",
+    "name": "Costco",
+    "date": "Thu Dec 10 · after close",
+    "head": "Q1 FY27 revenue $75.77B (up 12.6%) vs about $75.02B expected; EPS $5.66 vs about $4.93 expected (about $4.93 excluding one-offs).",
+    "move": "After hours Dec 10: about +0.2% (described as muted); Dec 10 close down 1.4%; premarket Dec 11 not found.",
+    "pts": [
+     "Reported EPS $5.66 included about $0.73 of one-time benefits ($0.34 tax benefit tied to the special dividend, $0.13 stock-compensation tax benefit, about $0.26 tariff refunds); excluding them EPS was about $4.93, roughly in line; net income $2.51B (up 25.6%), operating income $2.92B (up 18.6%).",
+     "Net sales $74.36B (up 12.7%); membership fees $1.41B (up 6.2%); total comps up 11.0% (7.7% ex gas and FX): US 12.2%, Canada 5.9%, other international 9.9%; traffic up 4.5%, ticket up 6.2%; digital sales up 19.6%.",
+     "Opened 9 warehouses in the quarter and plans 19 more this fiscal year to reach 967; paid members 84.6M (up 4.0%) with 43.5M executive members; US and Canada renewal rate 92.4%; reinvesting some tariff refunds into lower member prices.",
+     "Guidance beyond the warehouse opening plan was not found.",
+     "Capex not found in the sources reviewed; paid a $30-per-share special dividend on Dec 4 (about $13.3B) and reportedly reauthorized its buyback (amount not found).",
+     "Gross margin, cash balance and headcount were not found in the sources reviewed."
+    ]
+   },
+   {
+    "idx": "ndx",
+    "sym": "LULU",
+    "name": "lululemon athletica",
+    "date": "Tue Dec 8 · after close",
+    "head": "Q3 FY26 revenue $2.34B (down 9%) vs about $2.31B consensus; EPS $1.74 (incl. $0.56 tariff-refund benefit) vs roughly $1.00 to $1.11 estimates.",
+    "move": "After hours Dec 8: down about 6% to 7%; premarket Dec 9: down about 5.8% to $91.46 (closing move not found).",
+    "pts": [
+     "EPS $1.74 was down 33% from $2.59 but above estimates; it includes $0.56 a share from IEEPA tariff refunds and interest ($85.5M received), implying about $1.18 excluding them; operating income $266.2M (down 39%), net income $191.5M (down 38%).",
+     "Americas revenue down 16% and international up 8% (3% constant currency); comparable sales down 13% overall and down 19% in the Americas; a category split was not found.",
+     "Will exit the footwear business, with final sales in the first half of 2027; the company is also described as in a 2027 reset year with a new CEO (name not confirmed in sources reviewed).",
+     "FY26 outlook cut (third cut this year): revenue $10.26B to $10.36B (down 7% to 8%) vs about $10.46B expected; EPS $9.34 to $9.59 (includes $1.43 of tariff refunds); Q4 revenue $3.03B to $3.13B (down 14% to 17%).",
+     "Capex not found in the sources reviewed; repurchased 2.6M shares for $280M in Q3 and the board added $1B on Dec 2, leaving about $1.3B authorized.",
+     "Footwear exit expected to cost about $30M to $35M in Q4 for inventory provisions, impairments and severance (severance not broken out; a headline cites 53 layoffs at a Portland hub, unverified); cash $1.2B, inventory $2.0B (flat y/y, units down 6%)."
     ]
    },
    {
@@ -308,6 +340,22 @@ window.MORNING_BRIEF = {
    },
    {
     "idx": "ndx",
+    "sym": "DLTR",
+    "name": "Dollar Tree",
+    "date": "Tue Nov 24 · before open",
+    "head": "Q3 FY26 net sales $5.07B (up 6.9%), comps up 4.6%; adjusted EPS $1.16 (GAAP $1.24).",
+    "move": "not found",
+    "pts": [
+     "Adjusted EPS $1.16 (down 4.1%) and GAAP EPS $1.24, both including a $0.42 net cost from tariff reinvestment; gross margin 35.7%, down 10 bps.",
+     "Continuing operations only (Family Dollar sold in 2025); comps +4.6% on traffic +3.8% and ticket +0.8%; no segment breakdown.",
+     "About 7,400 stores now on the multi-price format; opened 84 stores and closed 9, ending at 9,511 locations.",
+     "FY26 guidance: net sales $20.6B to $20.7B, comps 3.5% to 4.0%, adjusted EPS $8.05 to $8.25 (includes about $0.65 tariff-refund benefit); Q4 adjusted EPS $2.46 to $2.66.",
+     "Capex $253.7M in Q3 ($752.5M year to date); repurchased 1.8M shares for $205M, with $2.3B authorization remaining.",
+     "Q3 free cash flow $121.6M; cash $966.4M and long-term debt $2.93B; no restructuring charges reported."
+    ]
+   },
+   {
+    "idx": "ndx",
     "sym": "CRWD",
     "name": "CrowdStrike",
     "date": "Mon Nov 23 · after close",
@@ -336,22 +384,6 @@ window.MORNING_BRIEF = {
      "Canceled its earnings call and withdrew prior financial guidance because of the pending deal.",
      "Capex and buybacks not disclosed in the sources reviewed.",
      "Operating cash flow $541M (57% of revenue), free cash flow $416.5M (44% margin), cash and investments $3.89B; non-GAAP operating margin 24.3%."
-    ]
-   },
-   {
-    "idx": "ndx",
-    "sym": "DLTR",
-    "name": "Dollar Tree",
-    "date": "Tue Nov 24 · before open",
-    "head": "Q3 FY26 net sales $5.07B (up 6.9%), comps up 4.6%; adjusted EPS $1.16 (GAAP $1.24).",
-    "move": "not found",
-    "pts": [
-     "Adjusted EPS $1.16 (down 4.1%) and GAAP EPS $1.24, both including a $0.42 net cost from tariff reinvestment; gross margin 35.7%, down 10 bps.",
-     "Continuing operations only (Family Dollar sold in 2025); comps +4.6% on traffic +3.8% and ticket +0.8%; no segment breakdown.",
-     "About 7,400 stores now on the multi-price format; opened 84 stores and closed 9, ending at 9,511 locations.",
-     "FY26 guidance: net sales $20.6B to $20.7B, comps 3.5% to 4.0%, adjusted EPS $8.05 to $8.25 (includes about $0.65 tariff-refund benefit); Q4 adjusted EPS $2.46 to $2.66.",
-     "Capex $253.7M in Q3 ($752.5M year to date); repurchased 1.8M shares for $205M, with $2.3B authorization remaining.",
-     "Q3 free cash flow $121.6M; cash $966.4M and long-term debt $2.93B; no restructuring charges reported."
     ]
    },
    {
@@ -440,7 +472,7 @@ window.MORNING_BRIEF = {
     "name": "AutoZone",
     "date": "Tue Dec 8 · before open",
     "head": "Q1 FY27 EPS $37.51 vs about $36.06 expected; revenue $4.96B (+7.2%); domestic comps +3.5% vs about 2.1% expected.",
-    "move": "not found",
+    "move": "Dec 8 reports conflict: up about 1.3% to 1.7% early (premarket), but later reports had shares down nearly 4% intraday (about $3,043 vs $3,237 before earnings); close not confirmed.",
     "pts": [
      "EPS $37.51 vs $31.04; net income $615.8M; operating profit +14.7% to $899.4M; gross margin 52.7% (+170 bp), mostly a non-cash LIFO benefit.",
      "Domestic same-store sales +3.5%, international +7.8% (+5.1% constant currency), total company +4.1%; international comps fell short of about 10.7% expected.",
@@ -456,7 +488,7 @@ window.MORNING_BRIEF = {
     "name": "Campbell's",
     "date": "Wed Dec 9 · before open",
     "head": "Q1 FY27 adjusted EPS $0.45 vs $0.42 expected; net sales $2.64B (-1.3%) vs about $2.57B expected.",
-    "move": "Premarket Dec 9: about +2%.",
+    "move": "Dec 9 reports conflict: premarket up about 2.1% to 2.7% (to about $23.43), but one outlet had shares over 2% lower intraday at $22.36; close not confirmed.",
     "pts": [
      "Adjusted EPS $0.45 beat; net sales fell 1.3% to $2.64B but topped estimates.",
      "Meals and Beverages sales $1.75B vs $1.71B a year earlier; Snacks $897M vs $1.07B.",
@@ -465,48 +497,96 @@ window.MORNING_BRIEF = {
      "Capex and capital return not found in the sources reviewed.",
      "Job reductions and plant closures are part of a cost program targeting about $500M of savings by fiscal 2030 (per prior quarter release); the CEO said much work remains."
     ]
+   },
+   {
+    "idx": "spx",
+    "sym": "CIEN",
+    "name": "Ciena",
+    "date": "Thu Dec 10 · before open",
+    "head": "Q4 FY26 revenue $1.80B (up 33%) vs about $1.76B expected; adjusted EPS $1.89 vs about $2.08 expected (GAAP EPS $1.47).",
+    "move": "Premarket Dec 10: about -5.5% to $249.77 from $264.25 (one page ticker showed about -11.6% at a different time); close not found.",
+    "pts": [
+     "Revenue beat but adjusted EPS missed; a larger-than-expected non-cash inventory charge (about $128M, roughly $0.34 a share) cut Q4 gross margin to 41.5% adjusted (40.5% GAAP) from 43.4%.",
+     "FY26 revenue $6.47B (up 36%): Optical Networking $4.61B (up about 42%), Routing and Switching $632M (up about 47%), Platform Software and Services $384M (up about 5%), Blue Planet $92M (down about 21%), Global Services $746M (up about 22%); no geographic split in the release.",
+     "AI-driven optical build-outs are the demand driver: pluggables revenue more than doubled for a second year, and Hyper-Rail has over $500M of orders from three hyperscalers; two customers made up about 42% of Q4 revenue.",
+     "FY27 guidance raised: revenue $8.6B plus or minus $200M, adjusted gross margin 46% and adjusted operating margin 27%; Q1 revenue $1.85B plus or minus $50M; FY29 target of $14B reiterated.",
+     "FY26 capex $259.8M (up from $140.8M) with $300M to $350M guided for FY27 (rising); new buyback authorization of up to $5.0B, with $450.5M repurchased in FY26.",
+     "Backlog roughly $11B exiting FY26 (call commentary); FY26 free cash flow about $684M; cash $2.11B plus investments, long-term debt $3.23B after $2.875B of convertible notes; restructuring costs $12.8M, headcount not disclosed."
+    ]
+   },
+   {
+    "idx": "spx",
+    "sym": "CASY",
+    "name": "Casey's General Stores",
+    "date": "Tue Dec 8 · after close",
+    "head": "Q2 FY27 EPS $5.95 vs about $5.78 expected; revenue $5.88B (vs $4.51B a year ago, lifted by fuel prices); revenue consensus not found.",
+    "move": "not found",
+    "pts": [
+     "Diluted EPS $5.95 (up 7.6%), net income $220.6M (up 6.9%), EBITDA $435.7M (up 6.2%); the EPS beat is per Earnings Whispers consensus.",
+     "Inside sales $1.77B (up 6.6%) with same-store sales up 4.0% and inside margin 42.5%; fuel revenue $3.91B, same-store gallons down 1.4%, fuel margin 43.5 cents per gallon; prepared food margin 59.7%.",
+     "Added 15 stores by acquisition and built 31 new ones while closing or divesting 16, ending at 2,974 stores; FY27 new-store plan raised to about 140 on more M&A.",
+     "FY27 EBITDA growth outlook raised to 10% to 12% from 8% to 10%; inside same-store sales growth 3% to 4.5%; same-store fuel gallons now negative 2% to flat (was minus 1% to plus 1%).",
+     "Capex guidance about $800M (unchanged; $417M spent in first half, up from $281M); about $50M of buybacks in Q2 with about $922M authorization left; quarterly dividend $0.65 per share.",
+     "First-half operating cash flow $756M (up from $719M); total debt about $2.43B, cash $584M and liquidity about $1.4B; headcount not disclosed."
+    ]
+   },
+   {
+    "idx": "spx",
+    "sym": "ULTA",
+    "name": "Ulta Beauty",
+    "date": "Thu Dec 3 · after close",
+    "head": "Q3 FY26 net sales $3.08B (up 7.8%) vs about $2.99B expected; EPS $5.90 vs about $5.63 expected; comps +5.8%.",
+    "move": "Premarket Dec 4: shares edged higher (one page tag showed about +5.9%); close not found.",
+    "pts": [
+     "Diluted EPS $5.90 (up 14.8%), net income $251.7M, operating income $345.6M (11.2% margin); comparable sales +5.8% with transactions +4.0%; gross margin 40.5%.",
+     "By category (share of sales): cosmetics 40%, skincare and wellness 23%, haircare 19%, fragrance 12% (up from 11%), services 4%; no segment financials reported.",
+     "Opened 21 stores in Q3 (19 US, 2 international) and remodeled 16, ending with 1,643 stores; inventory $2.82B (up 2.7%) on new brand launches and new stores.",
+     "FY26 guidance raised: net sales growth 7.9% to 8.0% (from 6.7% to 7.2%), comps 4.4% to 4.5%, operating income growth 9.6% to 10.3%, EPS $29.05 to $29.25 (midpoint slightly below the roughly $29.38 consensus).",
+     "Capex guidance unchanged at $400M to $450M ($234M spent in nine months); repurchased about $1.2B of stock in nine months with $644M authorization remaining, program expected to finish at end of FY26.",
+     "Nine-month operating cash flow $510M (up from $322M); cash $239M against $700M short-term debt; no restructuring or headcount changes disclosed."
+    ]
    }
   ],
   "sources": [
    [
-    "Broadcom Q4 FY26 earnings call recap (Investing.com)",
+    "Broadcom Q4 FY26 call recap (Investing.com)",
     "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811"
    ],
    [
-    "Adobe Q4 FY26 slides and results (Investing.com)",
-    "https://www.investing.com/news/company-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-5077820"
-   ],
-   [
-    "Adobe Q4 call highlights (Yahoo Finance)",
+    "Adobe Q4 FY26 call highlights (Yahoo Finance)",
     "https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html"
    ],
    [
-    "Synopsys 8-K Exhibit 99.1 Q4 FY26 (SEC)",
-    "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
+    "Costco Q1 FY27 earnings (StockAnalysis)",
+    "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
    ],
    [
-    "Synopsys Q4 beat and raised outlook (Investing.com)",
-    "https://www.investing.com/news/stock-market-news/synopsys-surges-67-on-strong-q4-beat-and-raised-outlook-5074658"
+    "Costco Q1 earnings beat leans on one-offs (InvestingLive)",
+    "https://investinglive.com/stocks/costco-s-q1-earnings-beat-leans-on-0-73-of-one-offs-as-sales-rise-12-7/"
    ],
    [
-    "Marvell Q3 FY27 reaction (Finviz)",
-    "https://finviz.com/news/429000/marvell-shares-fall-7-as-lumentum-acquisition-concerns-overshadow-record-revenue-and-improved-outlook"
+    "Lululemon Q3 FY26 and footwear exit (StockAnalysis)",
+    "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/"
    ],
    [
-    "Marvell Q3 FY27 analysis (Futurum)",
-    "https://futurumgroup.com/?p=99488"
+    "Lululemon outlook cut (Finviz)",
+    "https://finviz.com/news/431590/lululemon-shares-fall-more-than-7-as-full-year-outlook-is-cut-and-footwear-exit-announced"
    ],
    [
-    "CrowdStrike 8-K Exhibit 99.1 Q3 FY27 (SEC)",
-    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+    "Lululemon stock trips on forecast (Finviz)",
+    "https://finviz.com/news/431788/lululemon-stock-trips-on-disappointing-forecast-footwear-exit"
    ],
    [
-    "Zscaler Q1 FY27 results (Pulse 2.0)",
-    "https://pulse2.com/zscaler-reports-record-cash-flow-as-revenue-and-arr-grow-more-than-20/"
-   ],
-   [
-    "Dollar Tree 8-K Exhibit 99.1 Q3 FY26 (SEC)",
+    "Dollar Tree Q3 8-K ex 99.1 (SEC)",
     "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm"
+   ],
+   [
+    "Zscaler Q1 FY27 results (Quiver Quant)",
+    "https://www.quiverquant.com/news/Zscaler+Reports+Strong+Q1+Fiscal+2027+Results+as+CrowdStrike+Acquisition+Announcement+Looms"
+   ],
+   [
+    "Earnings calendar week of Dec 7, 2026 (Stock Titan)",
+    "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
    ],
    [
     "Kroger 8-K Ex 99.1 Q3 2026",
@@ -529,24 +609,45 @@ window.MORNING_BRIEF = {
     "https://www.sec.gov/Archives/edgar/data/0000014693/000001469326000055/fy27_q2xer-wdataevergreen.htm"
    ],
    [
-    "CNBC stocks moving Dec 3 2026",
-    "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+    "Ciena Q4 FY26 8-K Exhibit 99.1 (SEC)",
+    "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
    ],
    [
-    "Unusual Whales premarket brief Dec 3 2026",
-    "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03"
+    "Ciena Q4 2026 earnings call coverage (Investing.com)",
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-ciena-q4-2026-results-miss-eps-stock-falls-93CH-5079765"
    ],
    [
-    "Hormel Q4 FY26 results (Placera/PRN)",
-    "https://www.placera.se/pressmeddelanden/hormel-foods-hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-20261203"
+    "Casey's Q2 FY27 results (Business Wire via FinancialContent)",
+    "https://www.financialcontent.com/article/bizwire-2026-12-8-caseys-announces-second-quarter-results"
    ],
    [
-    "Campbell's Q1 FY27 coverage (Wisevoter)",
-    "https://wisevoter.com/world/us/2026/12/09/campbells-reaffirms-forecasts-first-quarter-results"
+    "Casey's Q2 FY27 analysis (Panabee)",
+    "https://www.panabee.com/news/casey-s-general-stores-earnings-q2-2027"
+   ],
+   [
+    "Ulta Q3 FY26 8-K Exhibit 99.1 (SEC)",
+    "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm"
+   ],
+   [
+    "Ulta Q3 FY26 beat and guidance (Finviz)",
+    "https://finviz.com/news/430123/ulta-beauty-shares-edge-higher-as-third-quarter-earnings-beat-estimates-and-full-year-guidance-improves"
+   ],
+   [
+    "Campbell's Q1 FY27 8-K Exhibit 99.1 (SEC)",
+    "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000040/exhibit991-q12027.htm"
+   ],
+   [
+    "Campbell's Q1 FY27 beat (StockAnalysis)",
+    "https://stockanalysis.com/news/cpb-q1-fy2027-earnings-beat/"
+   ],
+   [
+    "AutoZone Q1 FY27 reaction (Finviz)",
+    "https://finviz.com/news/431267/autozone-shares-rise-17-as-first-quarter-earnings-exceed-estimates-and-net-sales-increase-72"
    ]
   ],
   "calendar": {
-   "week": "Week of Dec 14, 2026 (fewer than 20 notable names remain for Dec 10-11, so next week is shown)",
+   "week": "Week of Dec 14, 2026",
+   "asof": "Dec 11, 2026",
    "days": [
     {
      "day": "Mon Dec 14",
@@ -580,6 +681,13 @@ window.MORNING_BRIEF = {
        "Jabil",
        "BMO",
        "$4.05",
+       0
+      ],
+      [
+       "FDX",
+       "FedEx",
+       "AMC",
+       "$5.27",
        0
       ],
       [
@@ -624,9 +732,9 @@ window.MORNING_BRIEF = {
       ],
       [
        "MU",
-       "Micron Technology",
+       "Micron",
        "AMC",
-       "$38.27",
+       "$38.29",
        1
       ],
       [
@@ -658,32 +766,39 @@ window.MORNING_BRIEF = {
      ]
     }
    ],
-   "note": "Dates match across TheStreet, Earnings Whispers and Breakaway; EPS consensus is from TheStreet only (Atlas shows Micron near $37.95), and Lennar timing is AMC per Earnings Whispers.",
+   "note": "Micron and Cintas are the only Nasdaq-100 reporters; Oracle (Mon) and Micron/Nike (Thu) lead the week, and Paychex is not here because it reports Dec 22.",
    "sources": [
     [
-     "TheStreet Earnings Calendar, Week of Dec 14",
+     "TheStreet earnings week of Dec 14",
      "https://pro.thestreet.com/earnings/week/2026-12-14"
     ],
     [
-     "Earnings Whispers week of Dec 14",
-     "https://www.earningswhispers.com/calweek/20261214"
+     "Stockti earnings calendar Dec 14-18",
+     "https://stockti.com/earnings-calendar/dec-14-18-2026"
     ],
     [
-     "Breakaway December 2026 calendar",
-     "https://getbreakaway.com/earnings/2026-12"
+     "Oracle date announcement",
+     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+    ],
+    [
+     "Micron date announcement",
+     "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+    ],
+    [
+     "Accenture date announcement",
+     "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
     ]
-   ],
-   "asof": "Dec 10, 2026"
+   ]
   }
  },
  "econ": {
-  "asof": "Dec 10, 2026 (8:30 AM data included)",
+  "asof": "Dec 11, 2026",
   "takeaways": [
-   "Inflation: November CPI fell 0.1% m/m (in line) and held at 3.7% y/y, with core up 0.2% m/m (consensus 0.3% in some sources) and 2.9% y/y versus 2.6% in September; gasoline fell 8.6% while shelter rose 0.4%, and October PCE ran 3.8% headline and 3.3% core.",
-   "Producer prices: October PPI final demand rose 0.3% m/m (0.4% expected) after an upwardly revised 1.4% in September, and is up 6.5% y/y, the largest rise since late 2022; November PPI is due Dec 15.",
-   "Labor market: November payrolls fell 6,000 versus about 90,000 expected, yet unemployment dipped to 4.0%; initial claims of 181,000 (week of Nov 28) were the lowest since 1969, and wage growth slowed to 3.0% y/y.",
-   "Consumer: October retail sales rose 0.2% (in line) with the control group up 0.6%; sentiment rebounded in November, with UMich at 51.5 and the Conference Board at 103.3, the highest since Jan 2025.",
-   "Fed/rates: The Fed raised rates 25 bp to 4.00%-4.25% on Dec 9 in a 12-0 vote, and the median dot implies about two more hikes in 2027; CME FedWatch showed about 71% odds of another hike at the Jan 26-27 meeting."
+   "Inflation: November CPI fell 0.1% m/m (in line) and held at 3.7% y/y, with core up 0.2% m/m and 2.9% y/y versus 2.6% in September; gasoline fell 8.6% while shelter rose 0.4%, and October PCE ran 3.8% headline and 3.3% core.",
+   "Producer prices: October PPI final demand rose 0.3% m/m (0.4% expected) after a revised 1.4% in September and is up 6.5% y/y; no 8:30 AM data are scheduled today, and November PPI is due Tue Dec 15 at 8:30 AM ET.",
+   "Labor market: November payrolls fell 6,000 versus about 90,000 expected while unemployment dipped to 4.0%; initial claims rose to 193,000 in the week of Dec 5 from 181,000 (lowest since 1969), and wage growth slowed to 3.0% y/y.",
+   "Consumer: October retail sales rose 0.2% with the control group up 0.6%; December preliminary UMich sentiment rose to 55.7 (53.0 expected) from 51.5, and Conference Board confidence hit 103.3 in November; November retail sales are due Dec 16.",
+   "Fed/rates: The Fed raised rates 25 bp to 4.00%-4.25% on Dec 9 in a 12-0 vote, and the median dot implies about two more hikes in 2027; markets priced roughly 76% odds of a January 27 hike as of Dec 10. Governors Waller and Cook speak today."
   ],
   "items": [
    {
@@ -711,10 +826,10 @@ window.MORNING_BRIEF = {
     "period": "Nov",
     "date": "Dec 10",
     "actual": "0.2%",
-    "expected": "0.3%",
+    "expected": "0.2%",
     "prior": "0.3%",
     "kind": "infl",
-    "res": "cool"
+    "res": "inline"
    },
    {
     "name": "Core CPI y/y",
@@ -741,10 +856,10 @@ window.MORNING_BRIEF = {
     "period": "Oct",
     "date": "Nov 13",
     "actual": "6.5%",
-    "expected": "",
-    "prior": "",
+    "expected": "6.6%",
+    "prior": "6.3%",
     "kind": "infl",
-    "res": "hot"
+    "res": "cool"
    },
    {
     "name": "Nonfarm payrolls",
@@ -778,13 +893,13 @@ window.MORNING_BRIEF = {
    },
    {
     "name": "Initial jobless claims",
-    "period": "Wk of Nov 28",
-    "date": "Dec 3",
-    "actual": "181K",
-    "expected": "195K",
-    "prior": "191K",
+    "period": "Wk of Dec 5",
+    "date": "Dec 10",
+    "actual": "193K",
+    "expected": "192K",
+    "prior": "181K",
     "kind": "labor",
-    "res": "beat"
+    "res": "inline"
    },
    {
     "name": "Retail sales m/m",
@@ -795,6 +910,16 @@ window.MORNING_BRIEF = {
     "prior": "0.8%",
     "kind": "cons",
     "res": "inline"
+   },
+   {
+    "name": "UMich sentiment (prelim)",
+    "period": "Dec",
+    "date": "Dec 4",
+    "actual": "55.7",
+    "expected": "53.0",
+    "prior": "51.5 (Nov final)",
+    "kind": "cons",
+    "res": "beat"
    },
    {
     "name": "UMich sentiment (final)",
@@ -879,14 +1004,6 @@ window.MORNING_BRIEF = {
   ],
   "upcoming": [
    [
-    "Thu Dec 10 · 8:30 AM ET",
-    "Initial jobless claims (actual not confirmed at 8:35)"
-   ],
-   [
-    "Thu Dec 10 · 1:00 PM ET",
-    "30-year bond auction"
-   ],
-   [
     "Fri Dec 11 · 9:40 AM ET",
     "Fed speakers Goolsbee and Barkin"
    ],
@@ -896,21 +1013,224 @@ window.MORNING_BRIEF = {
    ],
    [
     "Tue Dec 15 · 8:30 AM ET",
-    "PPI (Nov)"
+    "PPI (Nov); prior 0.3% m/m, 6.5% y/y"
    ],
    [
-    "Jan 26-27, 2027",
-    "FOMC meeting"
+    "Wed Dec 16 · 8:30 AM ET",
+    "Retail sales (Nov); prior 0.2%, control group 0.6%"
+   ],
+   [
+    "Wed Dec 16 · 9:45 AM ET",
+    "S&P Global flash US PMIs (Dec)"
+   ],
+   [
+    "Thu Dec 17 · 8:30 AM ET",
+    "Initial jobless claims; prior 193K"
    ]
   ],
+  "calendar": {
+   "week": "Week of Dec 14, 2026",
+   "days": [
+    {
+     "day": "Mon Dec 14",
+     "events": [
+      [
+       "Time TBC",
+       "White House committee meeting on Fed Governor Lisa Cook (per Wisevoter; time not listed)",
+       0
+      ]
+     ]
+    },
+    {
+     "day": "Tue Dec 15",
+     "events": [
+      [
+       "7:00 AM",
+       "Fed Vice Chair Bowman pre-recorded remarks, FSB outreach",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Empire State Manufacturing Survey (Dec)",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Producer Price Index (Nov)",
+       1
+      ],
+      [
+       "10:00 AM",
+       "Fed Vice Chair Bowman testifies, Senate Banking Committee",
+       0
+      ]
+     ]
+    },
+    {
+     "day": "Wed Dec 16",
+     "events": [
+      [
+       "7:00 AM",
+       "MBA Mortgage Applications",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Retail Sales and control group (Nov)",
+       1
+      ],
+      [
+       "9:00 AM",
+       "Fed Vice Chair Bowman speaks, Yale CEO Summit",
+       0
+      ],
+      [
+       "9:15 AM",
+       "Industrial Production and Capacity Utilization (Nov)",
+       0
+      ],
+      [
+       "9:45 AM",
+       "S&P Global US Manufacturing, Services and Composite PMI (Dec, flash)",
+       0
+      ],
+      [
+       "Time TBC",
+       "NAHB Housing Market Index (Dec)",
+       0
+      ],
+      [
+       "Time TBC",
+       "Business Inventories (Oct)",
+       0
+      ],
+      [
+       "10:30 AM",
+       "EIA Petroleum Status Report",
+       0
+      ]
+     ]
+    },
+    {
+     "day": "Thu Dec 17",
+     "events": [
+      [
+       "8:30 AM",
+       "Initial Jobless Claims",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Housing Starts and Building Permits",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Philadelphia Fed Business Outlook Survey (Dec)",
+       0
+      ],
+      [
+       "8:30 AM",
+       "Import and Export Prices",
+       0
+      ],
+      [
+       "Time TBC",
+       "Pending Home Sales",
+       0
+      ],
+      [
+       "Time TBC",
+       "Kansas City Fed Manufacturing Survey",
+       0
+      ],
+      [
+       "10:30 AM",
+       "EIA Natural Gas Storage Report",
+       0
+      ],
+      [
+       "2:00 PM",
+       "Fed SCOOS dealer financing survey",
+       0
+      ],
+      [
+       "4:30 PM",
+       "Fed Balance Sheet (H.4.1)",
+       0
+      ]
+     ]
+    },
+    {
+     "day": "Fri Dec 18",
+     "events": [
+      [
+       "10:00 AM",
+       "University of Michigan Consumer Sentiment (Dec, final)",
+       0
+      ],
+      [
+       "Time TBC",
+       "Leading Economic Indicators",
+       0
+      ],
+      [
+       "1:00 PM",
+       "Baker Hughes Rig Count",
+       0
+      ],
+      [
+       "All day",
+       "Triple-witching options expiration; S&P 500 and Nasdaq 100 rebalance",
+       0
+      ]
+     ]
+    }
+   ],
+   "note": "No FOMC meeting this week; PPI on Tuesday and retail sales plus flash PMIs on Wednesday lead the data, and no Treasury coupon auctions are scheduled (20-year bond reopening is Dec 22).",
+   "sources": [
+    [
+     "Econoday weekly calendar (showed Dec 7-11 only; next week not yet posted)",
+     "https://us.econoday.com/byweek.asp?cust=us"
+    ],
+    [
+     "Federal Reserve December 2026 calendar",
+     "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    ],
+    [
+     "Wisevoter: calendar week of Dec 14",
+     "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
+    ],
+    [
+     "LiteFinance weekly calendar Dec 14-20",
+     "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+    ],
+    [
+     "MEXC US economic calendar December 2026",
+     "https://www.mexc.com/crypto-pulse/article/us-economic-calendar-december-2026-194619"
+    ],
+    [
+     "Helious US calendar December 2026",
+     "https://helious.io/calendar/2026-12"
+    ]
+   ]
+  },
   "sources": [
    [
     "StockAnalysis: November 2026 CPI",
     "https://stockanalysis.com/news/cpi-inflation-november-2026/"
    ],
    [
-    "BLS / StockAnalysis: October 2026 CPI",
-    "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+    "Trading Economics week ahead Dec 7",
+    "https://tradingeconomics.com/articles/12042026175734.htm"
+   ],
+   [
+    "StockAnalysis: jobless claims Dec 10",
+    "https://stockanalysis.com/news/jobless-claims-december-10-2026/"
+   ],
+   [
+    "InvestingLive: December UMich prelim",
+    "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/"
    ],
    [
     "Fox Business: Fed decision Dec 9, 2026",
@@ -923,10 +1243,6 @@ window.MORNING_BRIEF = {
    [
     "BLS: PPI up 6.5% for year ended October 2026",
     "https://www.bls.gov/opub/ted/2026/producer-price-index-up-6-5-percent-for-the-year-ended-october-2026.htm"
-   ],
-   [
-    "StockAnalysis: jobless claims Dec 3",
-    "https://stockanalysis.com/news/jobless-claims-december-3-2026/"
    ],
    [
     "StockAnalysis: October retail sales",
@@ -948,222 +1264,38 @@ window.MORNING_BRIEF = {
     "InvestingLive: durable goods",
     "https://investinglive.com/news/us-october-durable-goods-orders-0-2-vs-0-6-expected/"
    ]
-  ],
-  "calendar": {
-   "week": "Week of Dec 7, 2026",
-   "days": [
-    {
-     "day": "Mon Dec 7",
-     "events": [
-      [
-       "1:00 PM",
-       "3-Year Note Auction",
-       0
-      ],
-      [
-       "3:00 PM",
-       "Consumer Credit (Oct)",
-       0
-      ]
-     ]
-    },
-    {
-     "day": "Tue Dec 8",
-     "events": [
-      [
-       "6:00 AM",
-       "NFIB Small Business Optimism Index (Nov)",
-       0
-      ],
-      [
-       "8:30 AM",
-       "International Trade in Goods and Services (Oct)",
-       0
-      ],
-      [
-       "8:30 AM",
-       "Productivity and Costs (Q3 revised)",
-       0
-      ],
-      [
-       "1:00 PM",
-       "10-Year Note Auction",
-       0
-      ],
-      [
-       "All day",
-       "FOMC meeting begins",
-       0
-      ]
-     ]
-    },
-    {
-     "day": "Wed Dec 9",
-     "events": [
-      [
-       "7:00 AM",
-       "MBA Mortgage Applications",
-       0
-      ],
-      [
-       "10:00 AM",
-       "Existing Home Sales (Nov)",
-       0
-      ],
-      [
-       "10:00 AM",
-       "Wholesale Inventories (Oct, prelim)",
-       0
-      ],
-      [
-       "10:30 AM",
-       "EIA Petroleum Status Report",
-       0
-      ],
-      [
-       "2:00 PM",
-       "FOMC rate decision and projections",
-       1
-      ],
-      [
-       "2:30 PM",
-       "Fed Chair Warsh press conference",
-       1
-      ]
-     ]
-    },
-    {
-     "day": "Thu Dec 10",
-     "events": [
-      [
-       "8:30 AM",
-       "CPI (Nov)",
-       1
-      ],
-      [
-       "8:30 AM",
-       "Initial Jobless Claims",
-       0
-      ],
-      [
-       "10:00 AM",
-       "Quarterly Services Survey (Q3)",
-       0
-      ],
-      [
-       "10:00 AM",
-       "Federal Reserve Board meeting",
-       0
-      ],
-      [
-       "10:30 AM",
-       "EIA Natural Gas Storage Report",
-       0
-      ],
-      [
-       "1:00 PM",
-       "30-Year Bond Auction",
-       0
-      ],
-      [
-       "2:00 PM",
-       "Monthly Treasury Statement (Nov)",
-       0
-      ],
-      [
-       "4:30 PM",
-       "Fed Balance Sheet",
-       0
-      ]
-     ]
-    },
-    {
-     "day": "Fri Dec 11",
-     "events": [
-      [
-       "9:40 AM",
-       "Fed's Goolsbee speaks",
-       0
-      ],
-      [
-       "9:40 AM",
-       "Fed's Barkin speaks",
-       0
-      ],
-      [
-       "1:00 PM",
-       "Baker Hughes Rig Count",
-       0
-      ],
-      [
-       "2:00 PM",
-       "Fed's Waller speaks",
-       0
-      ],
-      [
-       "2:15 PM",
-       "Fed's Cook speaks",
-       0
-      ],
-      [
-       "All day",
-       "US government funding deadline",
-       0
-      ]
-     ]
-    }
-   ],
-   "note": "Light data week dominated by Wednesday's FOMC decision and Thursday's CPI; no PMI, ISM, JOLTS or payrolls fall this week (ISM is out Dec 1 and 3, payrolls were Dec 4), and PPI is due Dec 15.",
-   "sources": [
-    [
-     "Econoday weekly calendar",
-     "https://us.econoday.com/byweek.asp?cust=us"
-    ],
-    [
-     "Action Forex economic calendar",
-     "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
-    ],
-    [
-     "Newsquawk weekly economic release",
-     "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
-    ],
-    [
-     "Trading Economics week ahead",
-     "https://tradingeconomics.com/articles/12042026175734.htm"
-    ]
-   ]
-  }
+  ]
  },
  "caps": {
-  "asof": "Dec 9 close",
+  "asof": "Dec 10 close",
   "items": [
    [
     "AAPL",
-    5120
+    4960
    ],
    [
     "GOOGL",
-    3470
+    3340
    ],
    [
     "GOOG",
-    3450
+    3320
    ],
    [
     "MSFT",
-    3400
+    3280
    ],
    [
     "NVDA",
-    3210
+    3020
    ],
    [
     "AMZN",
-    2780
+    2700
    ],
    [
     "SPCX",
-    1870
+    1890
    ],
    [
     "META",
@@ -1171,7 +1303,7 @@ window.MORNING_BRIEF = {
    ],
    [
     "AVGO",
-    1510
+    1540
    ],
    [
     "TSLA",
@@ -1179,440 +1311,412 @@ window.MORNING_BRIEF = {
    ],
    [
     "WMT",
-    999.47
+    986.8
    ],
    [
     "MU",
-    838.81
+    805.54
    ],
    [
     "AMD",
-    725.22
+    674.87
    ],
    [
     "ASML",
-    499.1
+    489.03
    ],
    [
     "COST",
-    479.13
+    473.25
    ],
    [
     "CSCO",
-    475.34
+    457.64
    ],
    [
     "PLTR",
-    453.97
+    435.81
    ],
    [
     "PANW",
-    374.27
+    360.52
    ],
    [
     "INTC",
-    305.88
+    283.18
    ],
    [
     "AMGN",
-    260.68
+    255.13
    ],
    [
     "TXN",
-    259.99
-   ],
-   [
-    "AMAT",
-    258.7
-   ],
-   [
-    "CRWD",
-    253.91
+    246.53
    ],
    [
     "NFLX",
-    246.13
+    246.34
    ],
    [
-    "LRCX",
-    239.49
+    "CRWD",
+    241.75
+   ],
+   [
+    "AMAT",
+    235.62
    ],
    [
     "LIN",
-    238.71
+    233.21
+   ],
+   [
+    "LRCX",
+    222.19
    ],
    [
     "GILD",
-    212.8
+    210.1
    ],
    [
     "SHOP",
-    198.23
+    188.09
    ],
    [
     "PEP",
-    188.1
+    184.95
    ],
    [
     "KLAC",
-    187.11
+    177.53
    ],
    [
     "TMUS",
-    172.82
+    171
    ],
    [
     "ARM",
-    172.42
+    162.77
    ],
    [
     "QCOM",
-    172.24
+    162.6
    ],
    [
     "ADI",
-    166.77
+    158.26
    ],
    [
     "APP",
-    144.79
+    145.24
    ],
    [
     "ISRG",
-    143.04
+    137.15
    ],
    [
     "VRTX",
-    137.18
+    133
    ],
    [
     "MRVL",
-    135.14
+    127.49
    ],
    [
     "FTNT",
-    129.17
+    125.92
    ],
    [
     "ADP",
-    127.07
+    124.89
    ],
    [
     "PDD",
-    126.85
-   ],
-   [
-    "STX",
-    123.49
+    124.49
    ],
    [
     "SBUX",
-    123.22
+    118.79
    ],
    [
-    "WDC",
-    117.96
+    "STX",
+    115.83
    ],
    [
     "BKNG",
-    115.59
+    112.73
    ],
    [
-    "ABNB",
-    111.39
+    "WDC",
+    111.08
    ],
    [
     "MAR",
-    109.78
+    108.48
    ],
    [
-    "SNDK",
-    106.34
+    "ABNB",
+    108.15
    ],
    [
     "REGN",
-    105.57
+    103.92
+   ],
+   [
+    "SNDK",
+    97.25
    ],
    [
     "MRNA",
-    101.3
+    96.58
    ],
    [
     "CMCSA",
-    96.48
+    93.32
    ],
    [
     "CSX",
-    91.55
+    88.81
    ],
    [
     "CTAS",
-    88.95
+    87.48
    ],
    [
     "SNPS",
-    87.13
+    84.28
    ],
    [
     "MNST",
-    86.33
-   ],
-   [
-    "CDNS",
-    85.57
-   ],
-   [
-    "CEG",
-    85.2
+    83.82
    ],
    [
     "MDLZ",
-    84.18
+    82.71
+   ],
+   [
+    "CEG",
+    81.98
+   ],
+   [
+    "CDNS",
+    81.58
    ],
    [
     "ADBE",
-    80.99
-   ],
-   [
-    "DASH",
-    75.21
+    79.4
    ],
    [
     "INTU",
-    74.94
-   ],
-   [
-    "HON",
-    74.84
-   ],
-   [
-    "MELI",
-    74.12
+    73.59
    ],
    [
     "ORLY",
-    73.1
+    72.95
+   ],
+   [
+    "DASH",
+    72.54
+   ],
+   [
+    "HON",
+    72.09
+   ],
+   [
+    "MELI",
+    71.99
    ],
    [
     "AEP",
-    69.52
-   ],
-   [
-    "DDOG",
-    66.73
-   ],
-   [
-    "MPWR",
-    66.22
+    67.56
    ],
    [
     "NXPI",
-    66.05
+    63.33
+   ],
+   [
+    "DDOG",
+    62.97
+   ],
+   [
+    "MPWR",
+    62.88
    ],
    [
     "ROST",
-    62.01
+    60.42
    ],
    [
     "FAST",
-    61.31
+    59.3
    ],
    [
     "PCAR",
-    58.37
+    56.2
    ],
    [
     "IDXX",
-    56.68
-   ],
-   [
-    "HONA",
-    54.34
+    55.75
    ],
    [
     "CCEP",
-    53.29
+    52.69
    ],
    [
-    "LITE",
-    52.83
-   ],
-   [
-    "XEL",
-    50.89
+    "HONA",
+    51.87
    ],
    [
     "FANG",
-    50.88
+    50.39
+   ],
+   [
+    "LITE",
+    50.11
+   ],
+   [
+    "XEL",
+    50
    ],
    [
     "ADSK",
-    49.39
+    48.04
    ],
    [
     "KDP",
-    48.8
-   ],
-   [
-    "BKR",
-    48.38
-   ],
-   [
-    "TRI",
-    48.35
+    47.24
    ],
    [
     "ROP",
-    47.91
+    46.8
    ],
    [
-    "PYPL",
-    47.19
+    "BKR",
+    46.4
+   ],
+   [
+    "TRI",
+    46.24
    ],
    [
     "EXC",
-    46.74
+    45.99
    ],
    [
-    "TTWO",
-    45.03
+    "PYPL",
+    45.32
    ],
    [
     "FER",
-    44.39
+    43.77
+   ],
+   [
+    "TTWO",
+    42.27
    ],
    [
     "PAYX",
-    41.08
+    40.11
    ],
    [
     "WDAY",
-    40.99
+    39.59
    ],
    [
     "RKLB",
-    36.7
-   ],
-   [
-    "ODFL",
-    36.5
+    35.82
    ],
    [
     "GEHC",
-    36.41
+    35.19
+   ],
+   [
+    "ODFL",
+    34.77
    ],
    [
     "TER",
-    35.7
-   ],
-   [
-    "ALAB",
-    33.59
+    33.01
    ],
    [
     "AXON",
-    33.38
+    31.38
+   ],
+   [
+    "ALAB",
+    31.37
    ],
    [
     "MCHP",
-    33.15
-   ],
-   [
-    "MSTR",
-    30.13
-   ],
-   [
-    "NBIS",
-    29.32
+    31.13
    ],
    [
     "DXCM",
-    29.04
+    28.37
    ],
    [
     "CPRT",
-    28.33
+    27.87
+   ],
+   [
+    "MSTR",
+    27.65
+   ],
+   [
+    "NBIS",
+    26.43
    ],
    [
     "CRWV",
-    26.1
+    24.43
    ],
    [
     "ALNY",
-    24.05
+    23.24
    ]
   ],
   "src": [
    [
-    "StockAnalysis Nasdaq-100 list",
+    "StockAnalysis Nasdaq-100 list (AAPL page dated Dec 10, 2026)",
     "https://stockanalysis.com/list/nasdaq-100-stocks/"
    ],
    [
-    "CompaniesMarketCap (top 12 cross-check)",
+    "CompaniesMarketCap (top-5 cross-check, no as-of date shown)",
     "https://companiesmarketcap.com/"
    ]
   ]
  },
  "sources": [
   [
-   "CNBC live updates Dec 9-10",
-   "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   "CNBC: stock market Dec 10",
+   "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
   ],
   [
-   "Raspberry Trades",
-   "https://raspberrytrades.com/stock-market-today"
+   "Portfolio Terminal close report",
+   "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
   ],
   [
-   "TMGM",
-   "https://tmgm.com/en/analysis/market-news/article/dow-jones-futures-dip-ahead-of-us-cpi-report-202612100855"
+   "Stock Market Watch digest",
+   "https://stockmarketwatch.com/digest/2026-12-10"
   ],
   [
-   "Investing Live",
-   "https://investinglive.com/news/what-are-the-main-events-for-today-104/"
+   "InvestingLive Asia-Pacific news",
+   "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
   ],
   [
-   "gCaptain",
-   "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
+   "GazeWire: futures",
+   "https://gazewire.com/economy/capital-markets/us-futures-slide-on-ai-financing-worries-yields-drop-oil-tumbles"
   ],
   [
-   "Stocktwits oil wrap",
-   "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-crude-holds-below-90-despite-iran-s-hormuz-threats-as-us-oil-inventories-climb/cN5Zn6gR9Di"
+   "PreMarket Daily",
+   "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/"
   ],
   [
-   "PolyesterTime",
-   "https://www.polyestertime.com/us-iran-war-oil-prices-89/"
+   "Straits Daily Brief",
+   "https://straits.live/briefs/2026-12-11"
   ],
   [
-   "StockTitan Nvidia",
-   "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
-  ],
-  [
-   "Electrek Tesla",
-   "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
-  ],
-  [
-   "Al Jazeera China tariffs",
-   "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan"
-  ],
-  [
-   "Kathmandu Post Russia-Ukraine",
-   "https://kathmandupost.com/world/2026/11/10/russia-and-ukraine-hold-us-backed-talks-after-trump-says-broad-deal-is-possible"
-  ],
-  [
-   "Khaleej Times gold",
-   "https://www.khaleejtimes.com/business/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus"
-  ],
-  [
-   "Longbridge premarket",
-   "https://longbridge.com/en/topics/45633557"
-  ],
-  [
-   "Unusual Whales premarket brief Dec 10",
-   "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
-  ],
-  [
-   "Saxo Market Quick Take Dec 10",
-   "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+   "Al Jazeera: Ukraine talks",
+   "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
   ]
  ]
 };
