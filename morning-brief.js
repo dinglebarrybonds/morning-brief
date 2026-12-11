@@ -1,17 +1,17 @@
 window.MORNING_BRIEF = {
  "date": "2026-12-11",
  "label": "Fri Dec 11, 2026",
- "asof": "As of 5:30 AM ET. 8:30 data not yet released. Next update: 8:35 AM ET.",
+ "asof": "As of 8:35 AM ET. No 8:30 AM US data scheduled today; premarket updated.",
  "outlook": {
   "rating": "bear",
-  "text": "Thursday's 2.9% S&P 500 drop (about 10% below its Oct 6 record) was driven by AI-funding worries, a hawkish Fed and sticky 3.7% inflation, and Nasdaq-100 futures are about 1% lower this morning after Asia sold off hard. Lower oil and a 10-year yield near 4.87% help at the margin; stabilization in AI-linked credit and a calm shutdown vote would change the tone."
+  "text": "Thursday's 2.9% S&P 500 drop (about 10% below its Oct 6 record) on AI-funding worries, a hawkish Fed and sticky 3.7% inflation gave way to a steadier premarket: futures recovered from overnight losses of up to 1.2% to roughly flat after Nvidia rose on CEO Huang's pledge of tighter chip-sale controls. A 10-year yield near 4.9%, a softer dollar and oil down about 5% help at the margin; renewed AI-credit stress, a 5% 10-year yield or a shutdown surprise would change the tone."
  },
  "items": [
   {
    "tag": "AI TRADE",
-   "rating": "bear",
-   "why": "AI financing stress hits Nvidia, chips, suppliers",
-   "text": "Nscale, an Nvidia-backed neocloud, paused its West Virginia campus built for Anthropic (a roughly $45B compute commitment) until financing closes, which it expects in Q1 2027. Nvidia fell more than 5% Thursday after its delayed 10-Q disclosed SEC, DOJ and Commerce probes tied to Megaspeed; AMD and Intel fell about 7%, CoreWeave 6%, Nebius nearly 10% and Caterpillar 6% to 8%, and the semiconductor ETF SMH lost about 5%. Overnight Kospi fell as much as 5.4%, Nikkei about 3.8%, and Nasdaq-100 futures are down roughly 1.1% to 1.2%."
+   "rating": "neutral-bear",
+   "why": "Futures stabilize; AI financing worries linger",
+   "text": "Nscale, an Nvidia-backed neocloud, paused its West Virginia campus built for Anthropic (a roughly $45B compute commitment) until financing closes, which it expects in Q1 2027. Nvidia fell more than 5% Thursday after its delayed 10-Q disclosed SEC, DOJ and Commerce probes tied to Megaspeed; AMD and Intel fell about 7%, CoreWeave 6%, Nebius nearly 10% and Caterpillar 6% to 8%, and the semiconductor ETF SMH lost about 5%. Overnight Kospi fell as much as 5.4%, Nikkei about 3.8% and Taiex about 5.3%, with Nasdaq-100 futures down as much as 1.2% before recovering to around flat by the 8:35 check as Nvidia rose premarket after CEO Jensen Huang apologized to Congress and pledged tighter controls on chip sales (reports differ on the exact futures level)."
   },
   {
    "tag": "FED",
@@ -23,7 +23,7 @@ window.MORNING_BRIEF = {
    "tag": "RATES",
    "rating": "neutral-bull",
    "why": "Yields easing but dollar surge tightens conditions",
-   "text": "The 10-year Treasury closed Thursday at 4.93% (intraday high near 4.99%) and was around 4.87% early Friday, with the 2-year near 4.71%; one source says a close above 5% would likely reignite selling in growth stocks. The dollar index closed near 105.7 after a gain of about 1%, its biggest one-day rise since 2025 by one account (sources differ on the level), and USD/JPY is near 161.7. Gold is near $3,650 to $3,660 an ounce after about a 2.5% drop Thursday. The Japanese 10-year yield fell about 8 bp to 2.56%, and Goldman expects a BOJ hike to 1.5% at next week's meeting."
+   "text": "The 10-year Treasury closed Thursday at 4.93% (intraday high near 4.99%) and was around 4.87% to 4.91% this morning (sources differ), with the 2-year near 4.71%; one source says a close above 5% would likely reignite selling in growth stocks. The dollar index was near 105.1 this morning, down about 0.5% after Thursday's gain of about 1% (sources differ on levels), and USD/JPY is near 161.7. Gold is near $3,650 to $3,660 an ounce after about a 2.5% drop Thursday. The Japanese 10-year yield fell about 8 bp to 2.56%, and Goldman expects a BOJ hike to 1.5% at next week's meeting."
   },
   {
    "tag": "DATA",
@@ -41,7 +41,7 @@ window.MORNING_BRIEF = {
    "tag": "OIL",
    "rating": "neutral-bull",
    "why": "Lower oil eases inflation pressure",
-   "text": "Brent fell about 4.5% to roughly $85.7-$85.9 and WTI about 5% to roughly $77.9 early Friday, with both heading for about 5% weekly declines, on ample-supply expectations, softer demand and a smaller geopolitical premium. WTI closed Thursday near $81.4. Sources differ slightly on exact levels, which were taken from overnight reports."
+   "text": "Brent fell about 5% to roughly $85.1-$86.4 and WTI about 5% to roughly $77.4-$78.3 this morning (outlets differ on timing), heading for about 5% weekly declines, on ample-supply expectations, softer demand, a smaller geopolitical premium and the House's non-binding Iran war-powers resolution. WTI closed Thursday near $81.4."
   },
   {
    "tag": "MOVERS",
@@ -56,7 +56,7 @@ window.MORNING_BRIEF = {
    "bullets": [
     [
      "Iran / Middle East",
-     "The House passed a fourth Iran war powers resolution 213-208 on Dec 10, which is largely symbolic as the Senate has not acted and the White House opposes it; Qatar blamed Iran for an attack on its LNG carrier Umm Slal. An Iranian official said the ball is in America's court on reopening shipping."
+     "The House passed a fourth Iran war powers resolution 213-208 on Dec 10, which is largely symbolic as the Senate has not acted and the White House opposes it; Qatar blamed Iran for an attack on its LNG carrier Umm Slal. An Iranian official said the ball is in America's court on reopening shipping. Israel's parliament reportedly ousted Prime Minister Netanyahu, opening the way to a minority government led by Eisenkot, per ActionForex."
     ],
     [
      "Russia / Ukraine",
@@ -1717,6 +1717,14 @@ window.MORNING_BRIEF = {
   [
    "Al Jazeera: Ukraine talks",
    "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+  ],
+  [
+   "ActionForex morning overview Dec 11",
+   "https://www.actionforex.com/action-insight/market-overview/663851-dollar-gives-back-gains-as-equity-selloff-eases-oil-plunges-on-political-developments/"
+  ],
+  [
+   "HuggingNews Nasdaq 100 futures reversal",
+   "https://huggingnews.com/us-markets/nasdaq-100-futures-reverse-12percent-drop-to-rise-05percent-as-nvidia-re-2fc19276"
   ]
  ]
 };
