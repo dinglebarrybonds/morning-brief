@@ -1,17 +1,17 @@
 window.MORNING_BRIEF = {
  "date": "2026-12-14",
  "label": "Mon Dec 14, 2026",
- "asof": "As of 5:30 AM ET. 8:30 data not yet released. Next update: 8:35 AM ET.",
+ "asof": "As of 8:35 AM ET. 8:30 data released: no major US release scheduled today.",
  "outlook": {
   "rating": "neutral-bull",
-  "text": "Futures are modestly higher on a tech bounce and lower oil after a 3% weekly S&P 500 drop, but a hawkish Fed, 4.9% yields and Oracle's after-close print keep risk high. A weak Oracle report, a Hormuz escalation or a failed Trump-Xi dinner would turn sentiment lower; cooler PPI and calmer oil would support a rebound."
+  "text": "Futures are modestly higher (S&P 500 about +0.2%, Nasdaq 100 about +0.1% to +0.3%) after a 3.2% weekly S&P drop, but a hawkish Fed, a roughly 4.9% 10-year and Oracle's after-close print keep risk high. A weak Oracle report, Hormuz escalation or a failed Trump-Xi dinner would turn sentiment lower; cooler PPI and calmer oil would support a rebound."
  },
  "items": [
   {
    "tag": "DATA",
    "rating": "neutral",
-   "why": "Quiet Monday; PPI and retail sales loom",
-   "text": "No 8:30 AM ET US release found for today; only Treasury bill auctions (13-week at 11:30 AM). Tuesday 8:30 AM: November PPI (one calendar sees -0.2% m/m, prior 0.3%; core 0.2%, prior 0.3%) and Empire State (9.5 vs 7.8). Wednesday: retail sales (forecasts conflict, flat to +0.6%), industrial production, flash PMIs. Thursday: claims (about 190K), housing starts, Philly Fed."
+   "why": "No 8:30 release today; PPI and retail sales ahead",
+   "text": "No major US economic release printed at 8:30 AM ET today; the calendar is empty until Tuesday. Tuesday 8:30 AM: November PPI (one calendar sees -0.2% m/m, prior 0.3%) and Empire State (9.5 vs 7.8 prior). Wednesday: retail sales (about flat expected; October was +0.2%), industrial production, flash PMIs. Thursday: jobless claims, housing starts, Philly Fed."
   },
   {
    "tag": "AI TRADE",
@@ -35,7 +35,7 @@ window.MORNING_BRIEF = {
    "tag": "OIL",
    "rating": "bullish-mild",
    "why": "Crude rebounds after steep Friday drop",
-   "text": "Brent settled Friday at $84.77 (-6%) and WTI at $77.20, lowest since early August, after the IEA cut its 2027 surplus forecast to 2.5M bpd from 3.8M. January WTI is up about 1.2%-1.5% near $78.2-$78.4 this morning on Gulf attacks and a House vote seeking to halt US military action against Iran. Lower crude eases inflation worries and lifted airlines Friday."
+   "text": "Brent settled Friday at $84.77 (-6%) and WTI at $77.20, lowest since early August, after the IEA cut its 2027 surplus forecast. This morning Brent is up about 1.3% near $85.88 and WTI up about 1.4% near $78.25 on Gulf attacks and a House vote seeking to halt US military action against Iran. Lower crude eased inflation worries and lifted airlines Friday."
   },
   {
    "tag": "ASIA EUROPE",
@@ -46,8 +46,8 @@ window.MORNING_BRIEF = {
   {
    "tag": "MOVERS",
    "rating": "neutral",
-   "why": "Puma slumps; deal news and Anthropic lockup",
-   "text": "Puma fell 10%-12% premarket after warning of a wider operating loss. Anthropic shares slipped in extended trading (about -3%) ahead of a lock-up expiry on Dec 15 that frees about 303M shares (roughly $35-37B). Reported deals: AstraZeneca nearing about $10B for Rhythm Pharmaceuticals, Baker Hughes selling its SSPS unit to Expro for $3.5B, and TSMC reportedly planning a 10% price increase (single-source headlines)."
+   "why": "Mixed single-stock news; Bristol, Boeing weak",
+   "text": "Per premarket reports, Bristol Myers fell about 9.9% (near $54) after the Phase 3 LIBREXIA Stroke trial of milvexian, run with J&J (about -1.4%), missed its primary endpoint; the AF study is due in Q1 2027. Boeing fell about 4% on a reported GE9X engine seal test failure, Freeport about 2.5% on a Wells Fargo downgrade, and Puma 10%-12% on a wider loss warning. Roblox rose about 4% on upgrades; Baker Hughes agreed to sell a unit to Expro for $3.5B; Anthropic fell about 3.5% ahead of a Dec 15 lock-up expiry covering about 303M shares."
   },
   {
    "tag": "GEOPOLITICS",
